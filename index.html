@@ -2,108 +2,504 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#4b1729">
-<meta name="description" content="Wedding invitation of Anusha and Vishal — 28 February 2027.">
-<title>Anusha & Vishal | Wedding Invitation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f3e9">
+<meta name="description" content="Anusha and Vishal warmly invite you to celebrate their wedding on 28 February 2027.">
+<title>Anusha &amp; Vishal — A Wedding Invitation</title>
 <style>
-:root{--wine:#4b1729;--wine2:#6b263d;--gold:#bd9454;--cream:#fffaf0;--ink:#422b2d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
-.hero{min-height:100svh;display:grid;place-items:center;padding:28px 18px;background:linear-gradient(#24101888,#24101899),url('assets/couple-main.webp') center 38%/cover}
-.hero-card{max-width:680px;width:100%;text-align:center;color:#fff8e9;padding:48px 24px;border:1px solid #d9b878;border-radius:220px 220px 18px 18px;background:#3c1728a8;backdrop-filter:blur(2px)}
-.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e8c98e}
-h1{font-size:clamp(42px,9vw,76px);font-weight:normal;margin:22px 0 12px;color:#f4d9a4}
-.amp{color:#fff;font-style:italic;font-size:.65em}.intro{font-size:17px;line-height:1.8;max-width:470px;margin:0 auto 24px}
-.rule{width:90px;height:1px;background:var(--gold);margin:22px auto}
-.date{font-size:20px;letter-spacing:.08em}.scroll{display:inline-block;margin-top:24px;color:#f4d9a4;text-decoration:none;border:1px solid #d9b878;padding:11px 22px;border-radius:30px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-section{padding:76px 20px}.wrap{max-width:980px;margin:auto}.section-title{text-align:center;color:var(--wine);font-size:clamp(30px,5vw,42px);font-weight:normal;margin:0 0 12px}.sub{text-align:center;color:#866c60;font-style:italic;margin:0 0 36px}
-.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.event{border:1px solid #d8c39d;background:#fffdf8;padding:30px 22px;text-align:center;box-shadow:0 8px 28px #4b17290b}
-.event .symbol{font-size:27px;color:var(--gold)}.event h3{color:var(--wine);font-size:24px;font-weight:normal;margin:12px 0}
-.event p{line-height:1.7;margin:7px 0}.event strong{color:#76502f}
-.gallery{background:#f4eadb}.photos{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:center}
-.photos img{width:100%;height:100%;max-height:600px;object-fit:cover;display:block;border:7px solid #fffdf8;box-shadow:0 8px 24px #32151b18}
-.photos .stack{display:grid;gap:14px}.photos .stack img{height:290px}
-.countdown{text-align:center;background:var(--wine);color:#fff5e5}.countdown .section-title{color:#f1d49e}
-.timer{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.unit{min-width:78px;padding:16px 10px;border:1px solid #c49c61}.unit b{display:block;font-size:32px;font-weight:normal;color:#f1d49e}.unit span{font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-.maplinks{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}.maplinks a,.share{display:inline-block;text-decoration:none;background:var(--wine);color:#fff5e5;padding:12px 20px;border-radius:30px;font:12px Arial,sans-serif;letter-spacing:.08em}
-footer{text-align:center;padding:48px 20px;background:#32121f;color:#f4d9a4}footer p{color:#fff5e5;line-height:1.8}
-@media(max-width:600px){.hero-card{padding:42px 18px}.photos{grid-template-columns:1fr}.photos .stack{grid-template-columns:1fr 1fr}.photos .stack img{height:220px}section{padding:58px 16px}}
+:root {
+  color-scheme: light;
+  --ivory: #f8f4eb;
+  --paper: #fffdf8;
+  --rose: #6d2538;
+  --wine: #491827;
+  --gold: #b28a4c;
+  --gold-light: #d7bd88;
+  --ink: #392b27;
+  --muted: #796a5d;
+  --line: #e6dac4;
+  --serif: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font-family: var(--serif); }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+button { font: inherit; }
+.site-header { position: absolute; z-index: 3; inset: 0 0 auto; padding: 21px 5vw; }
+.nav { max-width: 1240px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { color: var(--wine); text-decoration: none; font-size: 19px; letter-spacing: .04em; white-space: nowrap; }
+.brand span { color: var(--gold); font-style: italic; }
+.nav-links { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 34px); }
+.nav-links a { color: var(--wine); text-decoration: none; font: 10px var(--sans); letter-spacing: .13em; text-transform: uppercase; }
+.nav-links a:hover, .nav-links a:focus-visible { color: var(--gold); }
+.music-button { border: 1px solid var(--gold); color: var(--wine); background: transparent; padding: 10px 15px; border-radius: 30px; cursor: pointer; font: 10px var(--sans); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.music-button:disabled { cursor: not-allowed; opacity: .7; }
+.hero { position: relative; min-height: 730px; min-height: 100svh; overflow: hidden; display: grid; align-items: center; padding: 112px 6vw 68px; background: radial-gradient(ellipse at 6% 14%, #fffdf9 0, transparent 34%), var(--ivory); }
+.hero:before { content: ""; position: absolute; width: 410px; height: 410px; border: 1px solid #d8c49c55; border-radius: 50%; left: -245px; top: 16%; box-shadow: 0 0 0 24px #d8c49c12, 0 0 0 50px #d8c49c0d; }
+.hero-inner { width: min(1190px, 100%); margin: auto; display: grid; grid-template-columns: 1fr .87fr; align-items: center; gap: clamp(35px, 7vw, 100px); }
+.hero-copy { position: relative; z-index: 1; padding: 10px 0; }
+.eyebrow { color: var(--gold); font: 10px var(--sans); letter-spacing: .28em; text-transform: uppercase; }
+.hero h1 { margin: 18px 0 8px; color: var(--wine); font-size: clamp(42px, 5.2vw, 72px); font-weight: 400; line-height: 1.06; }
+.hero h1 em { color: var(--gold); font-weight: 400; }
+.hero-subtitle { margin: 0 0 25px; color: var(--rose); font-size: clamp(18px, 2vw, 25px); font-style: italic; }
+.ornament { display: flex; align-items: center; gap: 12px; width: 170px; margin: 24px 0; color: var(--gold); font-size: 14px; }
+.ornament:before, .ornament:after { content: ""; height: 1px; flex: 1; background: var(--gold-light); }
+.hero-quote { max-width: 450px; color: var(--muted); font-size: 16px; line-height: 1.9; }
+.hero-date { margin-top: 25px; color: var(--wine); font-size: 14px; letter-spacing: .12em; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 12px 21px; border: 1px solid var(--rose); border-radius: 2px; background: var(--rose); color: white; text-decoration: none; font: 10px var(--sans); letter-spacing: .15em; text-transform: uppercase; transition: background .2s, color .2s, transform .2s; cursor: pointer; }
+.button:hover, .button:focus-visible { background: transparent; color: var(--rose); transform: translateY(-2px); }
+.button-outline { background: transparent; color: var(--rose); }
+.button-outline:hover, .button-outline:focus-visible { background: var(--rose); color: white; }
+.hero-photo-wrap { justify-self: center; position: relative; width: min(100%, 450px); padding: 13px; }
+.hero-photo-wrap:before, .hero-photo-wrap:after { content: ""; position: absolute; z-index: 0; border: 1px solid var(--gold); border-radius: 50% 50% 4px 4px; inset: 0; transform: rotate(3deg); }
+.hero-photo-wrap:after { inset: 9px -5px -9px 5px; transform: rotate(-2deg); opacity: .6; }
+.hero-photo { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: .79; object-fit: cover; object-position: center 38%; border: 7px solid var(--paper); border-radius: 50% 50% 4px 4px; box-shadow: 0 20px 55px #49182720; }
+.photo-caption { position: absolute; z-index: 2; right: 0; bottom: 30px; padding: 12px 18px; background: var(--paper); color: var(--wine); font-size: 15px; font-style: italic; box-shadow: 0 7px 22px #49182718; }
+.petal { position: absolute; z-index: 0; width: 13px; height: 20px; border-radius: 90% 10% 90% 10%; background: #d6b77c77; animation: drift 12s ease-in-out infinite; pointer-events: none; }
+.petal-one { top: 22%; left: 44%; }
+.petal-two { top: 67%; left: 7%; animation-delay: -5s; transform: scale(.7); }
+.petal-three { top: 15%; right: 8%; animation-delay: -8s; transform: scale(.6); }
+@keyframes drift { 0%, 100% { translate: 0 0; rotate: 0deg; opacity: .25; } 50% { translate: 16px 27px; rotate: 38deg; opacity: .7; } }
+section { padding: 92px 6vw; }
+.section-inner { width: min(1120px, 100%); margin: auto; }
+.section-heading { text-align: center; margin: 0; color: var(--wine); font-size: clamp(32px, 4vw, 48px); font-weight: 400; }
+.section-kicker { margin: 0 0 13px; color: var(--gold); text-align: center; font: 10px var(--sans); letter-spacing: .26em; text-transform: uppercase; }
+.section-lead { max-width: 600px; margin: 15px auto 42px; color: var(--muted); text-align: center; font-size: 16px; line-height: 1.8; }
+.couple-section { background: var(--paper); }
+.couple-intro { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(35px, 8vw, 100px); }
+.couple-copy .section-kicker, .couple-copy .section-heading { text-align: left; }
+.couple-copy p { color: var(--muted); font-size: 16px; line-height: 1.95; }
+.couple-image { width: 100%; max-height: 500px; object-fit: cover; border: 8px solid white; box-shadow: 0 14px 40px #49182715; }
+.events-section { background: linear-gradient(180deg, #f8f4eb, #f2eade); }
+.events-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.event-card { position: relative; padding: 31px 23px 26px; border: 1px solid var(--line); background: #fffdf9; text-align: center; box-shadow: 0 12px 32px #49182708; }
+.event-card:before { content: ""; position: absolute; inset: 7px; border: 1px solid #e8dcc5; pointer-events: none; }
+.event-icon { position: relative; color: var(--gold); font-size: 25px; }
+.event-card h3 { position: relative; min-height: 54px; margin: 13px 0 15px; color: var(--wine); font-size: 23px; font-weight: 400; }
+.event-card p { position: relative; margin: 7px 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.event-card .event-date { color: var(--ink); font-size: 14px; }
+.event-card .event-time { color: var(--rose); font-style: italic; }
+.event-card .button { position: relative; margin-top: 15px; }
+.schedule-section { background: var(--paper); }
+.schedule { max-width: 700px; margin: 38px auto 0; border-left: 1px solid var(--gold-light); }
+.schedule-item { position: relative; margin: 0 0 0 25px; padding: 0 0 28px 20px; }
+.schedule-item:last-child { padding-bottom: 0; }
+.schedule-item:before { content: ""; position: absolute; left: -30px; top: 5px; width: 9px; height: 9px; border: 1px solid var(--gold); border-radius: 50%; background: var(--ivory); box-shadow: 0 0 0 4px var(--paper); }
+.schedule-item h3 { margin: 0 0 5px; color: var(--wine); font-size: 20px; font-weight: 400; }
+.schedule-item p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.countdown-section { position: relative; overflow: hidden; background: var(--wine); color: var(--paper); }
+.countdown-section:after { content: "❧"; position: absolute; right: 3%; bottom: -60px; color: #ffffff0c; font-size: 260px; pointer-events: none; }
+.countdown-section .section-heading { color: #f5e8ce; }
+.countdown-section .section-kicker { color: var(--gold-light); }
+.countdown-section .section-lead { color: #e5d6c6; margin-bottom: 28px; }
+.timer { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.time-unit { min-width: 105px; padding: 15px 18px; border: 1px solid #d5b87999; text-align: center; }
+.time-unit b { display: block; color: #f1d8a4; font-size: 35px; font-weight: 400; }
+.time-unit span { color: #eee2d5; font: 9px var(--sans); letter-spacing: .18em; text-transform: uppercase; }
+.gallery-section { background: #f3ecdf; }
+.gallery { display: grid; grid-template-columns: 1.15fr .85fr; grid-template-rows: repeat(3, 170px); gap: 16px; }
+.gallery-item { position: relative; display: block; min-height: 170px; overflow: hidden; padding: 0; border: 5px solid var(--paper); background: #e7dccb; box-shadow: 0 9px 28px #49182712; cursor: zoom-in; }
+.gallery-item:first-child { grid-row: span 3; min-height: 520px; }
+.gallery-item img { display: block; width: 100%; height: 100%; min-height: inherit; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.gallery-item:hover img, .gallery-item:focus-visible img { transform: scale(1.035); }
+.gallery-item:after { content: "View photograph  ↗"; position: absolute; right: 12px; bottom: 12px; padding: 8px 11px; background: #fffdf0e8; color: var(--wine); font: 10px var(--sans); letter-spacing: .08em; }
+.invitation-section { background: var(--paper); }
+.invitation-frame { max-width: 760px; min-height: 240px; margin: 35px auto 0; padding: 34px; border: 1px solid var(--gold-light); outline: 1px solid #e8ddc8; outline-offset: -8px; background: var(--ivory); text-align: center; }
+.invitation-frame img { display: block; max-width: 100%; max-height: 78vh; margin: auto; object-fit: contain; cursor: zoom-in; box-shadow: 0 8px 26px #392b271c; }
+.invitation-placeholder { max-width: 500px; margin: 12px auto; color: var(--muted); line-height: 1.8; }
+.invitation-placeholder strong { color: var(--wine); font-weight: 400; }
+.invitation-actions { display: flex; justify-content: center; gap: 12px; margin-top: 22px; }
+.invitation-actions .button:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+.venues-section { background: linear-gradient(180deg, #f3ecdf, #f8f4eb); }
+.venue-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 35px; }
+.venue { padding: 23px; border-top: 1px solid var(--gold); background: #fffdf8aa; text-align: center; }
+.venue h3 { margin: 0 0 9px; color: var(--wine); font-size: 20px; font-weight: 400; }
+.venue p { min-height: 42px; margin: 0 0 16px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.venue a { color: var(--rose); font: 10px var(--sans); letter-spacing: .12em; text-decoration-color: var(--gold); text-underline-offset: 4px; text-transform: uppercase; }
+.closing { padding: 72px 6vw; background: var(--wine); color: var(--paper); text-align: center; }
+.closing .section-kicker { color: var(--gold-light); }
+.closing h2 { margin: 12px 0; color: #f5e8ce; font-size: clamp(34px, 5vw, 54px); font-weight: 400; }
+.closing p { max-width: 530px; margin: 0 auto; color: #e7d8c8; font-size: 16px; line-height: 1.8; }
+.closing .ornament { margin: 23px auto; }
+.footer-note { padding: 15px; background: #35121f; color: #dfcba9; text-align: center; font: 9px var(--sans); letter-spacing: .12em; }
+.lightbox { width: min(92vw, 1050px); max-width: none; max-height: 92vh; padding: 12px; border: 1px solid var(--gold-light); background: var(--paper); box-shadow: 0 20px 90px #1c0c14aa; }
+.lightbox::backdrop { background: #201116d9; }
+.lightbox img { display: block; max-width: 100%; max-height: calc(92vh - 75px); margin: auto; object-fit: contain; }
+.lightbox-close { display: block; margin: 0 0 10px auto; border: 0; background: transparent; color: var(--wine); font: 11px var(--sans); letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
+.status { min-height: 1.5em; margin: 12px 0 0; color: var(--muted); font: 12px var(--sans); }
+.toast { position: fixed; z-index: 5; right: 12px; bottom: 12px; max-width: calc(100vw - 24px); padding: 10px 14px; border: 1px solid var(--line); background: #fffdf0ed; box-shadow: 0 6px 24px #392b2720; }
+.toast:empty { display: none; }
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .65s ease, transform .65s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (max-width: 820px) {
+  .site-header { padding: 16px 5vw; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 9px; letter-spacing: .08em; }
+  .hero { min-height: auto; }
+  .hero-inner { grid-template-columns: 1fr .82fr; gap: 25px; }
+  .hero-photo-wrap { max-width: 340px; }
+  .events-grid, .venue-list { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .event-card h3 { min-height: auto; }
+  .venue p { min-height: auto; }
+}
+@media (max-width: 600px) {
+  html { scroll-padding-top: 68px; }
+  .site-header { position: relative; background: var(--ivory); padding: 13px 18px; }
+  .nav { flex-wrap: wrap; gap: 12px; }
+  .brand { font-size: 17px; }
+  .nav-links { order: 3; width: 100%; justify-content: space-between; }
+  .nav-links a { font-size: 8px; }
+  .music-button { margin-left: auto; padding: 9px 11px; font-size: 9px; }
+  .hero { padding: 42px 22px 57px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 34px; }
+  .hero-copy { text-align: center; }
+  .hero h1 { font-size: clamp(44px, 12vw, 64px); }
+  .hero-quote { margin-left: auto; margin-right: auto; }
+  .ornament { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-photo-wrap { width: min(83%, 340px); }
+  .petal-one { left: 12%; }
+  section { padding: 67px 20px; }
+  .couple-intro { grid-template-columns: 1fr; gap: 25px; }
+  .couple-copy .section-kicker, .couple-copy .section-heading { text-align: center; }
+  .couple-copy p { text-align: center; }
+  .couple-image { max-height: 370px; }
+  .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 300px 165px 165px; gap: 9px; }
+  .gallery-item:first-child { grid-row: auto; grid-column: span 2; min-height: 0; }
+  .gallery-item:last-child { grid-column: span 2; }
+  .gallery-item { min-height: 0; }
+  .gallery-item img { min-height: 0; }
+  .gallery-item:first-child img { height: 300px; }
+  .gallery-item:not(:first-child) img { height: 165px; }
+  .gallery-item:after { right: 6px; bottom: 6px; padding: 6px 7px; font-size: 8px; }
+  .invitation-frame { padding: 24px 18px; }
+  .time-unit { min-width: 76px; padding: 12px 9px; }
+  .time-unit b { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
 </style>
 </head>
 <body>
-<header class="hero" id="home">
-  <div class="hero-card">
-    <div class="eyebrow">Together with our families</div>
-    <div class="rule"></div>
-    <p class="intro">With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.</p>
-    <h1>Anusha <span class="amp">&</span> Vishal</h1>
-    <div class="rule"></div>
-    <div class="date">28 February 2027</div>
-    <a class="scroll" href="#celebration">View Invitation</a>
-  </div>
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home">Anusha <span>&amp;</span> Vishal</a>
+    <div class="nav-links">
+      <a href="#story">Our Story</a>
+      <a href="#celebration">Celebrations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#invitation">Invitation</a>
+    </div>
+    <button class="music-button" id="musicToggle" type="button" disabled aria-describedby="musicStatus" title="Add a music track to the assets folder and set musicPath in the page script to enable playback.">♫ Music unavailable</button>
+  </nav>
 </header>
 
-<section id="celebration">
- <div class="wrap">
-  <h2 class="section-title">The Wedding Celebrations</h2>
-  <p class="sub">Your presence and blessings mean so much to us</p>
-  <div class="events">
-   <article class="event"><div class="symbol">❖</div><h3>Wedding</h3><p><strong>Sunday, 28 February 2027</strong></p><p>Muhurtham: <strong>10:05 AM</strong></p><p>Goli Temple</p><a class="share" href="https://www.google.com/maps/search/?api=1&query=Goli+Temple+Sirsi+Karnataka" target="_blank" rel="noopener">Get Directions</a></article>
-   <article class="event"><div class="symbol">❖</div><h3>Vadhu Pravesha</h3><p><strong>Sunday, 28 February 2027</strong></p><p>Godhuli Muhurta</p><p>Groom's House, Kangod</p><a class="share" href="https://www.google.com/maps/search/?api=1&query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener">Get Directions</a></article>
-   <article class="event"><div class="symbol">❖</div><h3>Reception</h3><p><strong>Sunday, 7 March 2027</strong></p><p>11:30 AM onwards</p><p>Havyaka Mahasabha</p><a class="share" href="https://www.google.com/maps/search/?api=1&query=Havyaka+Mahasabha+Karnataka" target="_blank" rel="noopener">Get Directions</a></article>
-  </div>
- </div>
-</section>
+<main>
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <span class="petal petal-one" aria-hidden="true"></span>
+    <span class="petal petal-two" aria-hidden="true"></span>
+    <span class="petal petal-three" aria-hidden="true"></span>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">A beautiful beginning</p>
+        <div class="ornament" aria-hidden="true">❧</div>
+        <p class="hero-subtitle">Together, With Love &amp; Blessings</p>
+        <h1 id="hero-title">ANUSHA <em>&amp;</em><br>VISHAL</h1>
+        <p class="hero-quote">“With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.”</p>
+        <p class="hero-date">SUNDAY &nbsp;·&nbsp; 28 FEBRUARY 2027</p>
+        <div class="hero-actions">
+          <a class="button" href="#celebration">Explore the invitation</a>
+          <a class="button button-outline" href="#invitation">Kannada invitation</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/couple-main.webp" alt="Anusha and Vishal together" fetchpriority="high" width="900" height="1140">
+        <span class="photo-caption">A new chapter begins</span>
+      </div>
+    </div>
+  </section>
 
-<section class="countdown">
- <div class="wrap">
-  <h2 class="section-title">Counting the Moments</h2>
-  <p class="sub" style="color:#e8d5c2">Until Anusha & Vishal's wedding</p>
-  <div class="timer" id="timer">
-   <div class="unit"><b id="days">--</b><span>Days</span></div>
-   <div class="unit"><b id="hours">--</b><span>Hours</span></div>
-   <div class="unit"><b id="minutes">--</b><span>Minutes</span></div>
-   <div class="unit"><b id="seconds">--</b><span>Seconds</span></div>
-  </div>
- </div>
-</section>
+  <section class="couple-section" id="story">
+    <div class="section-inner couple-intro reveal">
+      <div class="couple-copy">
+        <p class="section-kicker">Two hearts, one journey</p>
+        <h2 class="section-heading">A little about us</h2>
+        <div class="ornament" aria-hidden="true">❧</div>
+        <p>With grateful hearts and the love of our families, we are beginning a beautiful new chapter together. It would mean the world to have you with us as we celebrate, make memories, and share the joy of our wedding.</p>
+        <p>We look forward to welcoming you and celebrating these special moments together.</p>
+      </div>
+      <img class="couple-image" src="assets/couple-portrait.webp" alt="Anusha and Vishal outdoors" loading="lazy" width="900" height="650">
+    </div>
+  </section>
 
-<section class="gallery">
- <div class="wrap">
-  <h2 class="section-title">A Little Love Story</h2>
-  <p class="sub">A few moments, a lifetime of memories</p>
-  <div class="photos">
-   <img src="assets/couple-main.webp" alt="Anusha and Vishal together">
-   <div class="stack">
-    <img src="assets/couple-bw.webp" alt="Anusha and Vishal — black and white portrait">
-    <img src="assets/couple-portrait.webp" alt="Anusha and Vishal outdoors">
-   </div>
-  </div>
- </div>
-</section>
+  <section class="events-section" id="celebration">
+    <div class="section-inner">
+      <p class="section-kicker">Save the dates</p>
+      <h2 class="section-heading">Wedding Celebrations</h2>
+      <p class="section-lead">Your presence and blessings will make each celebration even more special.</p>
+      <div class="events-grid">
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">❖</div>
+          <h3>Wedding Ceremony</h3>
+          <p class="event-date">Sunday, 28 February 2027</p>
+          <p class="event-time">Muhurtham · 10:05 AM</p>
+          <p>Goli Temple</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Goli+Temple+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer">Find the venue</a>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">❖</div>
+          <h3>Groom's House Ceremony</h3>
+          <p class="event-date">Sunday, 28 February 2027</p>
+          <p class="event-time">Godhuli Muhurta</p>
+          <p>Groom's House, Kangod</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer">Find the venue</a>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">❖</div>
+          <h3>Reception</h3>
+          <p class="event-date">Sunday, 7 March 2027</p>
+          <p class="event-time">11:30 AM onwards</p>
+          <p>Havyaka Mahasabha, Bangalore</p>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Havyaka+Mahasabha+Bangalore" target="_blank" rel="noopener noreferrer">Find the venue</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<footer>
- <div class="eyebrow">With love and gratitude</div>
- <h2 style="font-size:34px;font-weight:normal;margin:14px 0">Anusha & Vishal</h2>
- <p>We look forward to celebrating with you.<br>Your presence will make our day even more special.</p>
- <button class="share" onclick="shareInvite()">Share Invitation</button>
-</footer>
+  <section class="schedule-section" id="schedule">
+    <div class="section-inner">
+      <p class="section-kicker">The day we say yes</p>
+      <h2 class="section-heading">Wedding Schedule</h2>
+      <p class="section-lead">We can’t wait to celebrate these moments with you.</p>
+      <div class="schedule">
+        <article class="schedule-item">
+          <h3>Wedding Ceremony</h3>
+          <p>Sunday, 28 February 2027 · Muhurtham at 10:05 AM<br>Goli Temple</p>
+        </article>
+        <article class="schedule-item">
+          <h3>Groom's House Ceremony</h3>
+          <p>Sunday, 28 February 2027 · Godhuli Muhurta<br>Groom's House, Kangod</p>
+        </article>
+        <article class="schedule-item">
+          <h3>Reception</h3>
+          <p>Sunday, 7 March 2027 · 11:30 AM onwards<br>Havyaka Mahasabha, Bangalore</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="countdown-section">
+    <div class="section-inner">
+      <p class="section-kicker">The countdown begins</p>
+      <h2 class="section-heading">Until our forever</h2>
+      <p class="section-lead" id="countdownMessage">Counting the moments until Anusha &amp; Vishal's wedding.</p>
+      <div class="timer" id="timer" aria-label="Countdown to the wedding">
+        <div class="time-unit"><b id="days">--</b><span>Days</span></div>
+        <div class="time-unit"><b id="hours">--</b><span>Hours</span></div>
+        <div class="time-unit"><b id="minutes">--</b><span>Minutes</span></div>
+        <div class="time-unit"><b id="seconds">--</b><span>Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="section-inner">
+      <p class="section-kicker">Our favourite moments</p>
+      <h2 class="section-heading">A Little Love Story</h2>
+      <p class="section-lead">A few photographs, a lifetime of memories. Tap any photo to see it in full.</p>
+      <div class="gallery">
+        <button class="gallery-item" type="button" data-lightbox="assets/couple-main.webp" data-alt="Anusha and Vishal together">
+          <img src="assets/couple-main.webp" alt="Anusha and Vishal together" loading="lazy" width="900" height="1140">
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="assets/couple-bw.webp" data-alt="Anusha and Vishal — black and white portrait">
+          <img src="assets/couple-bw.webp" alt="Anusha and Vishal — black and white portrait" loading="lazy" width="900" height="650">
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="assets/couple-portrait.webp" data-alt="Anusha and Vishal outdoors">
+          <img src="assets/couple-portrait.webp" alt="Anusha and Vishal outdoors" loading="lazy" width="900" height="650">
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="assets/rings-mehendi.webp" data-alt="Wedding rings and mehendi detail">
+          <img src="assets/rings-mehendi.webp" alt="Wedding rings and mehendi detail" loading="lazy" width="900" height="650">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="invitation-section" id="invitation">
+    <div class="section-inner">
+      <p class="section-kicker">A cherished tradition</p>
+      <h2 class="section-heading">Traditional Wedding Invitation</h2>
+      <p class="section-lead">Our family’s Kannada invitation, shared with love.</p>
+      <div class="invitation-frame">
+        <p class="invitation-placeholder" id="invitationMessage">The original Kannada invitation image was not included in the project. Place the unedited original in <strong>assets</strong> as <strong>kannada-invitation</strong> with its original extension, then set <strong>invitationPath</strong> in the page script to its relative path.</p>
+        <img id="invitationImage" alt="Original Kannada wedding invitation card" hidden>
+        <div class="invitation-actions">
+          <a class="button button-outline" id="downloadInvitation" href="#" download hidden>Download original</a>
+          <button class="button button-outline" id="viewInvitation" type="button" hidden>View full size</button>
+        </div>
+        <p class="status" id="invitationStatus" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="venues-section" id="venues">
+    <div class="section-inner">
+      <p class="section-kicker">We’ll save you a place</p>
+      <h2 class="section-heading">Find the Celebrations</h2>
+      <p class="section-lead">Open a map search for each celebration venue.</p>
+      <div class="venue-list">
+        <article class="venue"><h3>Goli Temple</h3><p>Wedding Ceremony<br>Sirsi, Karnataka</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Goli+Temple+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer">Open Google Maps</a></article>
+        <article class="venue"><h3>Groom's House, Kangod</h3><p>Groom's House Ceremony<br>Kangod, Karnataka</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer">Open Google Maps</a></article>
+        <article class="venue"><h3>Havyaka Mahasabha</h3><p>Reception<br>Bangalore</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Havyaka+Mahasabha+Bangalore" target="_blank" rel="noopener noreferrer">Open Google Maps</a></article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="closing">
+    <p class="section-kicker">With love and gratitude</p>
+    <h2>Thank you</h2>
+    <div class="ornament" aria-hidden="true">❧</div>
+    <p>We are so grateful for your love and blessings. We look forward to celebrating with you and making memories that will last a lifetime.</p>
+    <p style="margin-top:22px;color:#f5e8ce;font-size:20px">Anusha &amp; Vishal</p>
+    <div class="hero-actions" style="justify-content:center">
+      <button class="button button-outline" id="shareInvite" type="button" style="border-color:#d7bd88;color:#f5e8ce">Share invitation</button>
+    </div>
+  </footer>
+</main>
+<div class="footer-note">WITH THE BLESSINGS OF OUR FAMILIES · FEBRUARY 2027</div>
+
+<audio id="backgroundMusic" loop preload="none"></audio>
+<p class="status toast" id="musicStatus" role="status" aria-live="polite"></p>
+<dialog class="lightbox" id="lightbox" aria-label="Photograph preview">
+  <button class="lightbox-close" id="closeLightbox" type="button">Close ×</button>
+  <img id="lightboxImage" alt="">
+</dialog>
 <script>
-const weddingDate = new Date('2027-02-28T10:05:00+05:30').getTime();
-function updateTimer(){
- const now=Date.now(), diff=Math.max(0,weddingDate-now);
- document.getElementById('days').textContent=Math.floor(diff/86400000);
- document.getElementById('hours').textContent=Math.floor(diff%86400000/3600000);
- document.getElementById('minutes').textContent=Math.floor(diff%3600000/60000);
- document.getElementById('seconds').textContent=Math.floor(diff%60000/1000);
-}
-updateTimer();setInterval(updateTimer,1000);
-function shareInvite(){
- const data={title:'Anusha & Vishal — Wedding Invitation',text:'Join us to celebrate Anusha & Vishal! Wedding: 28 February 2027, 10:05 AM at Goli Temple. Reception: 7 March 2027, 11:30 AM onwards at Havyaka Mahasabha.'};
- if(navigator.share) navigator.share(data).catch(()=>{});
- else {navigator.clipboard?.writeText(data.text);alert('Invitation text copied. Share your website link after publishing.');}
-}
+(() => {
+  "use strict";
+  const weddingDate = new Date("2027-02-28T10:05:00+05:30").getTime();
+  const countdownMessage = document.getElementById("countdownMessage");
+  function updateTimer() {
+    const remaining = weddingDate - Date.now();
+    if (remaining <= 0) {
+      document.getElementById("days").textContent = "0";
+      document.getElementById("hours").textContent = "0";
+      document.getElementById("minutes").textContent = "0";
+      document.getElementById("seconds").textContent = "0";
+      countdownMessage.textContent = "With love and blessings, the celebrations have begun.";
+      return;
+    }
+    document.getElementById("days").textContent = String(Math.floor(remaining / 86400000));
+    document.getElementById("hours").textContent = String(Math.floor(remaining % 86400000 / 3600000));
+    document.getElementById("minutes").textContent = String(Math.floor(remaining % 3600000 / 60000));
+    document.getElementById("seconds").textContent = String(Math.floor(remaining % 60000 / 1000));
+  }
+  updateTimer();
+  window.setInterval(updateTimer, 1000);
+
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImage = document.getElementById("lightboxImage");
+  function showImage(src, alt) {
+    lightboxImage.src = src;
+    lightboxImage.alt = alt;
+    lightbox.showModal();
+  }
+  document.querySelectorAll("[data-lightbox]").forEach((item) => {
+    item.addEventListener("click", () => showImage(item.dataset.lightbox, item.dataset.alt || ""));
+  });
+  document.getElementById("closeLightbox").addEventListener("click", () => lightbox.close());
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) lightbox.close();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && lightbox.open) lightbox.close();
+  });
+
+  const invitationPath = "";
+  if (invitationPath) {
+    const image = document.getElementById("invitationImage");
+    const message = document.getElementById("invitationMessage");
+    const download = document.getElementById("downloadInvitation");
+    const view = document.getElementById("viewInvitation");
+    image.src = invitationPath;
+    image.hidden = false;
+    message.hidden = true;
+    download.href = invitationPath;
+    download.hidden = false;
+    view.hidden = false;
+    view.addEventListener("click", () => showImage(invitationPath, image.alt));
+    image.addEventListener("click", () => showImage(invitationPath, image.alt));
+  }
+
+  const musicPath = "";
+  const musicButton = document.getElementById("musicToggle");
+  const musicStatus = document.getElementById("musicStatus");
+  const music = document.getElementById("backgroundMusic");
+  if (musicPath) {
+    music.src = musicPath;
+    musicButton.disabled = false;
+    musicButton.textContent = "♫ Play music";
+    musicButton.setAttribute("aria-label", "Play background music");
+  }
+  musicButton.addEventListener("click", async () => {
+    if (music.paused) {
+      try {
+        await music.play();
+        musicButton.textContent = "♫ Pause music";
+        musicButton.setAttribute("aria-label", "Pause background music");
+        musicStatus.textContent = "";
+      } catch {
+        musicStatus.textContent = "Music could not be played. Check that the audio file is a supported format.";
+      }
+    } else {
+      music.pause();
+      musicButton.textContent = "♫ Play music";
+      musicButton.setAttribute("aria-label", "Play background music");
+    }
+  });
+
+  const revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealItems.forEach((item) => observer.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add("is-visible"));
+  }
+
+  document.getElementById("shareInvite").addEventListener("click", async () => {
+    const shareData = {
+      title: "Anusha & Vishal — Wedding Invitation",
+      text: "Join us to celebrate Anusha & Vishal! Wedding: 28 February 2027, 10:05 AM at Goli Temple. Reception: 7 March 2027, 11:30 AM onwards at Havyaka Mahasabha, Bangalore.",
+      url: window.location.href
+    };
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+      } catch (error) {
+        if (error.name !== "AbortError") musicStatus.textContent = "The invitation could not be shared from this browser.";
+      }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
+      musicStatus.textContent = "Invitation details and link copied.";
+    } catch {
+      musicStatus.textContent = "Use your browser’s address bar to copy and share the invitation link.";
+    }
+  });
+})();
 </script>
 </body>
 </html>
