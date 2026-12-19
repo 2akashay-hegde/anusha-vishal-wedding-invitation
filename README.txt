@@ -19,13 +19,10 @@ Optional original invitation card:
   for example: const invitationPath = "assets/kannada-invitation.png";
 - The page will then show the image with full-size viewing and download controls.
 
-Optional background music:
-- No music track was present in the supplied project.
-- To enable the visitor-controlled music button, add a track named
-  wedding-music.mp3, wedding-music.ogg, or wedding-music.wav to assets/.
-- In index.html, set musicPath in the page script to that relative path,
-  for example: const musicPath = "assets/wedding-music.mp3";
+Background music:
+- The visitor-controlled player uses assets/wedding-music.mp3.
 - Music does not start unless a visitor presses Play.
+- Only include audio you have permission to publish.
 
 Publish with GitHub Pages:
 1. Push the project files to the repository's main branch.
