@@ -35,8 +35,11 @@ button { font: inherit; }
 .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 34px); }
 .nav-links a { color: var(--wine); text-decoration: none; font: 10px var(--sans); letter-spacing: .13em; text-transform: uppercase; }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--gold); }
+.music-controls { display: flex; align-items: center; gap: 9px; }
 .music-button { border: 1px solid var(--gold); color: var(--wine); background: transparent; padding: 10px 15px; border-radius: 30px; cursor: pointer; font: 10px var(--sans); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
 .music-button:disabled { cursor: not-allowed; opacity: .7; }
+.music-status { max-width: 230px; margin: 0; color: var(--muted); font: 10px/1.4 var(--sans); }
+.music-status:empty { display: none; }
 .hero { position: relative; min-height: 730px; min-height: 100svh; overflow: hidden; display: grid; align-items: center; padding: 112px 6vw 68px; background: radial-gradient(ellipse at 6% 14%, #fffdf9 0, transparent 34%), var(--ivory); }
 .hero:before { content: ""; position: absolute; width: 410px; height: 410px; border: 1px solid #d8c49c55; border-radius: 50%; left: -245px; top: 16%; box-shadow: 0 0 0 24px #d8c49c12, 0 0 0 50px #d8c49c0d; }
 .hero-inner { width: min(1190px, 100%); margin: auto; display: grid; grid-template-columns: 1fr .87fr; align-items: center; gap: clamp(35px, 7vw, 100px); }
@@ -57,7 +60,7 @@ button { font: inherit; }
 .hero-photo-wrap { justify-self: center; position: relative; width: min(100%, 450px); padding: 13px; }
 .hero-photo-wrap:before, .hero-photo-wrap:after { content: ""; position: absolute; z-index: 0; border: 1px solid var(--gold); border-radius: 50% 50% 4px 4px; inset: 0; transform: rotate(3deg); }
 .hero-photo-wrap:after { inset: 9px -5px -9px 5px; transform: rotate(-2deg); opacity: .6; }
-.hero-photo { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: .79; object-fit: cover; object-position: center 38%; border: 7px solid var(--paper); border-radius: 50% 50% 4px 4px; box-shadow: 0 20px 55px #49182720; }
+.hero-photo { position: relative; z-index: 1; display: block; width: 100%; height: clamp(280px, 84vw, 520px); object-fit: cover; object-position: center 38%; border: 7px solid var(--paper); border-radius: 50% 50% 4px 4px; box-shadow: 0 20px 55px #49182720; }
 .photo-caption { position: absolute; z-index: 2; right: 0; bottom: 30px; padding: 12px 18px; background: var(--paper); color: var(--wine); font-size: 15px; font-style: italic; box-shadow: 0 7px 22px #49182718; }
 .petal { position: absolute; z-index: 0; width: 13px; height: 20px; border-radius: 90% 10% 90% 10%; background: #d6b77c77; animation: drift 12s ease-in-out infinite; pointer-events: none; }
 .petal-one { top: 22%; left: 44%; }
@@ -153,7 +156,9 @@ section { padding: 92px 6vw; }
   .brand { font-size: 17px; }
   .nav-links { order: 3; width: 100%; justify-content: space-between; }
   .nav-links a { font-size: 8px; }
-  .music-button { margin-left: auto; padding: 9px 11px; font-size: 9px; }
+  .music-controls { margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
+  .music-button { padding: 9px 11px; font-size: 9px; }
+  .music-status { max-width: 100%; text-align: right; font-size: 9px; }
   .hero { padding: 42px 22px 57px; }
   .hero-inner { grid-template-columns: 1fr; gap: 34px; }
   .hero-copy { text-align: center; }
@@ -196,7 +201,10 @@ section { padding: 92px 6vw; }
       <a href="#gallery">Gallery</a>
       <a href="#invitation">Invitation</a>
     </div>
-    <button class="music-button" id="musicToggle" type="button" disabled aria-describedby="musicStatus" title="Add a music track to the assets folder and set musicPath in the page script to enable playback.">♫ Music unavailable</button>
+    <div class="music-controls">
+      <button class="music-button" id="musicToggle" type="button" disabled aria-describedby="musicStatus" title="Add a music track to the assets folder and set musicPath in the page script to enable playback.">♫ Music unavailable</button>
+      <p class="music-status" id="musicStatus" role="status" aria-live="polite"></p>
+    </div>
   </nav>
 </header>
 
@@ -219,7 +227,7 @@ section { padding: 92px 6vw; }
         </div>
       </div>
       <div class="hero-photo-wrap">
-        <img class="hero-photo" src="assets/couple-main.webp" alt="Anusha and Vishal together" fetchpriority="high" width="900" height="1140">
+        <img class="hero-photo" src="assets/couple-main.webp" alt="Anusha and Vishal together" fetchpriority="high" width="1365" height="2048">
         <span class="photo-caption">A new chapter begins</span>
       </div>
     </div>
@@ -374,7 +382,7 @@ section { padding: 92px 6vw; }
 <div class="footer-note">WITH THE BLESSINGS OF OUR FAMILIES · FEBRUARY 2027</div>
 
 <audio id="backgroundMusic" loop preload="none"></audio>
-<p class="status toast" id="musicStatus" role="status" aria-live="polite"></p>
+<p class="status toast" id="shareStatus" role="status" aria-live="polite"></p>
 <dialog class="lightbox" id="lightbox" aria-label="Photograph preview">
   <button class="lightbox-close" id="closeLightbox" type="button">Close ×</button>
   <img id="lightboxImage" alt="">
@@ -439,22 +447,26 @@ section { padding: 92px 6vw; }
   const musicPath = "assets/wedding-music.mp3";
   const musicButton = document.getElementById("musicToggle");
   const musicStatus = document.getElementById("musicStatus");
+  const shareStatus = document.getElementById("shareStatus");
   const music = document.getElementById("backgroundMusic");
   if (musicPath) {
     music.src = musicPath;
     musicButton.disabled = false;
     musicButton.textContent = "♫ Play music";
     musicButton.setAttribute("aria-label", "Play background music");
+    musicButton.title = "Play background music";
   }
   async function startMusic() {
     try {
       await music.play();
       musicButton.textContent = "♫ Pause music";
       musicButton.setAttribute("aria-label", "Pause background music");
+      musicButton.title = "Pause background music";
       musicStatus.textContent = "";
     } catch (error) {
-      musicButton.textContent = "♫ Tap to play music";
+      musicButton.textContent = error.name === "NotAllowedError" ? "♫ Tap to play" : "♫ Try music again";
       musicButton.setAttribute("aria-label", "Play background music");
+      musicButton.title = "Play background music";
       musicStatus.textContent = error.name === "NotAllowedError"
         ? "Your browser blocked automatic playback. Tap the music button to start."
         : "Music could not start. Check that the audio file is a supported format.";
@@ -468,6 +480,7 @@ section { padding: 92px 6vw; }
       music.pause();
       musicButton.textContent = "♫ Play music";
       musicButton.setAttribute("aria-label", "Play background music");
+      musicButton.title = "Play background music";
     }
   });
 
@@ -496,15 +509,15 @@ section { padding: 92px 6vw; }
       try {
         await navigator.share(shareData);
       } catch (error) {
-        if (error.name !== "AbortError") musicStatus.textContent = "The invitation could not be shared from this browser.";
+        if (error.name !== "AbortError") shareStatus.textContent = "The invitation could not be shared from this browser.";
       }
       return;
     }
     try {
       await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
-      musicStatus.textContent = "Invitation details and link copied.";
+      shareStatus.textContent = "Invitation details and link copied.";
     } catch {
-      musicStatus.textContent = "Use your browser’s address bar to copy and share the invitation link.";
+      shareStatus.textContent = "Use your browser’s address bar to copy and share the invitation link.";
     }
   });
 })();
