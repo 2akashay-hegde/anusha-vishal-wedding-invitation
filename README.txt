@@ -21,7 +21,8 @@ Optional original invitation card:
 
 Background music:
 - The visitor-controlled player uses assets/wedding-music.mp3.
-- Music does not start unless a visitor presses Play.
+- The page attempts to start music on load. Browsers may block audible autoplay;
+  when blocked, visitors can start it with the on-page music button.
 - Only include audio you have permission to publish.
 
 Publish with GitHub Pages:

@@ -446,16 +446,24 @@ section { padding: 92px 6vw; }
     musicButton.textContent = "♫ Play music";
     musicButton.setAttribute("aria-label", "Play background music");
   }
+  async function startMusic() {
+    try {
+      await music.play();
+      musicButton.textContent = "♫ Pause music";
+      musicButton.setAttribute("aria-label", "Pause background music");
+      musicStatus.textContent = "";
+    } catch (error) {
+      musicButton.textContent = "♫ Tap to play music";
+      musicButton.setAttribute("aria-label", "Play background music");
+      musicStatus.textContent = error.name === "NotAllowedError"
+        ? "Your browser blocked automatic playback. Tap the music button to start."
+        : "Music could not start. Check that the audio file is a supported format.";
+    }
+  }
+  if (musicPath) startMusic();
   musicButton.addEventListener("click", async () => {
     if (music.paused) {
-      try {
-        await music.play();
-        musicButton.textContent = "♫ Pause music";
-        musicButton.setAttribute("aria-label", "Pause background music");
-        musicStatus.textContent = "";
-      } catch {
-        musicStatus.textContent = "Music could not be played. Check that the audio file is a supported format.";
-      }
+      await startMusic();
     } else {
       music.pause();
       musicButton.textContent = "♫ Play music";
