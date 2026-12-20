@@ -64,8 +64,6 @@ img { max-width: 100%; }
 .invitation-cover__subtitle { margin: 0; color: var(--cream); font: italic 500 clamp(18px, 2.4vw, 25px)/1.35 var(--serif); }
 .invitation-cover__copy h1 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 .16em; margin: 16px 0; color: var(--cream); font: 500 clamp(48px, 8vw, 82px)/1 var(--serif); }
 .invitation-cover__copy h1 i { color: var(--gold-soft); }
-.invitation-cover__message { max-width: 470px; margin: 0 auto 15px; color: var(--cream); font: 17px/1.6 var(--serif); }
-.invitation-cover__date { margin: 0; color: var(--gold-soft); font: 700 11px/1.8 var(--sans); letter-spacing: .2em; text-transform: uppercase; }
 .invitation-cover__actions { display: grid; justify-items: center; gap: 13px; margin-top: 24px; }
 .invitation-cover__actions .button { min-width: 190px; }
 .invitation-cover__skip { color: var(--cream); font: 12px/1.5 var(--serif); text-decoration-color: var(--gold-soft); text-underline-offset: 4px; }
@@ -233,7 +231,6 @@ html[lang="kn"] .copyright { letter-spacing: 0; text-transform: none; }
   .invitation-cover { padding: 14px; }
   .invitation-cover__frame { min-height: calc(100svh - 28px); padding: 36px 20px; }
   .invitation-cover__copy h1 { font-size: clamp(42px, 12vw, 58px); }
-  .invitation-cover__message { font-size: 16px; }
   .site-header { position: relative; padding: 12px 0; background: var(--cream); }
   .nav { flex-wrap: wrap; gap: 8px 10px; }
   .brand { white-space: nowrap; }
