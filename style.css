@@ -49,7 +49,7 @@ img { max-width: 100%; }
 .nav__links, .nav__actions { display: flex; align-items: center; gap: clamp(12px, 2vw, 26px); }
 .nav__links a { color: var(--ink); font: 700 10px var(--sans); letter-spacing: .11em; text-decoration: none; text-transform: uppercase; }
 .nav__links a:hover, .nav__links a:focus-visible { color: var(--kumkum); }
-.nav__actions { gap: 10px; }
+.nav__actions { display: none; }
 .language-toggle, .music-toggle { min-height: 38px; border: 1px solid var(--gold); background: #fffaf0cc; color: var(--kumkum); cursor: pointer; }
 .language-toggle { padding: 8px 11px; font: 700 11px var(--sans); }
 .music-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 30px; font: 700 10px var(--sans); letter-spacing: .06em; }
