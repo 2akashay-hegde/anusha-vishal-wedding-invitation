@@ -42,6 +42,34 @@ img { max-width: 100%; }
 .button--light:hover, .button--light:focus-visible { background: var(--cream); color: var(--kumkum); }
 .text-link, .calendar-button { padding: 0; border: 0; background: none; color: var(--kumkum); font: 700 11px/1.5 var(--sans); letter-spacing: .06em; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; cursor: pointer; }
 
+.invitation-cover {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 24px;
+  overflow: hidden;
+  background-image: linear-gradient(180deg, rgba(48, 25, 34, .5), rgba(48, 25, 34, .56) 45%, rgba(48, 25, 34, .64)), url("assets/hero-background.jpeg");
+  background-position: center;
+  background-size: cover;
+  color: var(--cream);
+}
+.invitation-cover::before { position: absolute; z-index: -1; inset: 0 0 auto; height: 12px; background: #4a3330; content: ""; }
+.invitation-cover__frame { position: relative; display: grid; width: min(920px, 100%); min-height: calc(100svh - 48px); place-items: center; padding: clamp(32px, 7vw, 72px); border: 1px solid #E5D6AE; background: rgba(48, 25, 34, .15); }
+.invitation-cover__frame::before { position: absolute; inset: 9px; border: 1px solid #E5D6AE99; content: ""; pointer-events: none; }
+.invitation-cover__copy { position: relative; z-index: 1; width: min(100%, 560px); text-align: center; text-shadow: 0 2px 8px #301922d9; }
+.invitation-cover__copy .eyebrow { color: var(--gold-soft); }
+.invitation-cover__copy .ornament { margin: 12px auto; color: var(--gold-soft); }
+.invitation-cover__subtitle { margin: 0; color: var(--cream); font: italic 500 clamp(18px, 2.4vw, 25px)/1.35 var(--serif); }
+.invitation-cover__copy h1 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 .16em; margin: 16px 0; color: var(--cream); font: 500 clamp(48px, 8vw, 82px)/1 var(--serif); }
+.invitation-cover__copy h1 i { color: var(--gold-soft); }
+.invitation-cover__message { max-width: 470px; margin: 0 auto 15px; color: var(--cream); font: 17px/1.6 var(--serif); }
+.invitation-cover__date { margin: 0; color: var(--gold-soft); font: 700 11px/1.8 var(--sans); letter-spacing: .2em; text-transform: uppercase; }
+.invitation-cover__actions { display: grid; justify-items: center; gap: 13px; margin-top: 24px; }
+.invitation-cover__actions .button { min-width: 190px; }
+.invitation-cover__skip { color: var(--cream); font: 12px/1.5 var(--serif); text-decoration-color: var(--gold-soft); text-underline-offset: 4px; }
+
 .site-header { position: absolute; z-index: 5; inset: 0 0 auto; padding: 20px 0; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: flex; align-items: center; gap: 5px; color: var(--kumkum); font: 500 21px var(--serif); text-decoration: none; }
@@ -202,6 +230,10 @@ html[lang="kn"] .copyright { letter-spacing: 0; text-transform: none; }
 
 @media (max-width: 760px) {
   .shell { width: min(100% - 36px, 560px); }
+  .invitation-cover { padding: 14px; }
+  .invitation-cover__frame { min-height: calc(100svh - 28px); padding: 36px 20px; }
+  .invitation-cover__copy h1 { font-size: clamp(42px, 12vw, 58px); }
+  .invitation-cover__message { font-size: 16px; }
   .site-header { position: relative; padding: 12px 0; background: var(--cream); }
   .nav { flex-wrap: wrap; gap: 8px 10px; }
   .brand { white-space: nowrap; }

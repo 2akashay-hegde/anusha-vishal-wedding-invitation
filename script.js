@@ -33,8 +33,22 @@ const backgroundMusic = document.getElementById("backgroundMusic");
 const liveStatus = document.getElementById("liveStatus");
 const menuToggle = document.getElementById("menuToggle");
 const mobileLinks = document.getElementById("mobileLinks");
+const invitationCover = document.getElementById("invitationCover");
+const invitationContent = document.getElementById("invitationContent");
 let currentLanguage = "en";
 let statusTimeout;
+
+function revealInvitationContent(event) {
+  event.preventDefault();
+  invitationCover.hidden = true;
+  invitationContent.hidden = false;
+  const heroTitle = document.getElementById("heroTitle");
+  heroTitle.focus();
+  window.scrollTo(0, 0);
+}
+
+document.getElementById("openInvitation").addEventListener("click", revealInvitationContent);
+document.getElementById("skipInvitation").addEventListener("click", revealInvitationContent);
 
 function showStatus(message) {
   liveStatus.textContent = message;

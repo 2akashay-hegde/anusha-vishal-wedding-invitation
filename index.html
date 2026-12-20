@@ -25,9 +25,30 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Lato:wght@400;700&family=Noto+Serif+Kannada:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261220-cover" defer></script>
 </head>
 <body>
+  <section class="invitation-cover" id="invitationCover" aria-labelledby="coverTitle">
+    <div class="invitation-cover__frame">
+      <div class="invitation-cover__copy">
+        <p class="eyebrow eyebrow--center" data-en="A beautiful beginning" data-kn="ಸುಂದರ ಆರಂಭ">A beautiful beginning</p>
+        <span class="ornament" aria-hidden="true">❧</span>
+        <p class="invitation-cover__subtitle" data-en="Together, with love &amp; blessings" data-kn="ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ">Together, with love &amp; blessings</p>
+        <h1 id="coverTitle"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
+        <p class="invitation-cover__message" data-en="With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever." data-kn="ನಮ್ಮ ಕುಟುಂಬದವರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ನಮ್ಮ ಹೊಸ ಜೀವನದ ಆರಂಭವನ್ನು ಸಂಭ್ರಮಿಸಲು ನಿಮ್ಮನ್ನು ಪ್ರೀತಿಯಿಂದ ಆಹ್ವಾನಿಸುತ್ತೇವೆ.">With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.</p>
+        <p class="invitation-cover__date" data-en="Sunday · 28 February 2027" data-kn="ಭಾನುವಾರ · 28 ಫೆಬ್ರವರಿ 2027">Sunday · 28 February 2027</p>
+        <div class="invitation-cover__actions">
+          <button class="button button--primary" id="openInvitation" type="button">
+            <span data-en="Open Invitation" data-kn="ಆಮಂತ್ರಣ ತೆರೆಯಿರಿ">Open Invitation</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+          <a class="invitation-cover__skip" id="skipInvitation" href="#home" data-en="Skip to invitation" data-kn="ಆಮಂತ್ರಣಕ್ಕೆ ಹೋಗಿ">Skip to invitation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="invitationContent" hidden>
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Anusha and Vishal, home"><span>Anusha</span><i>&amp;</i><span>Vishal</span></a>
@@ -62,7 +83,7 @@
           <p class="eyebrow" data-en="A beautiful beginning" data-kn="ಸುಂದರ ಆರಂಭ">A beautiful beginning</p>
           <span class="ornament" aria-hidden="true">❧</span>
           <p class="hero__subtitle" data-en="Together, with love &amp; blessings" data-kn="ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ">Together, with love &amp; blessings</p>
-          <h1 id="heroTitle"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
+          <h1 id="heroTitle" tabindex="-1"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
           <p class="hero__invitation" data-en="With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever." data-kn="ನಮ್ಮ ಕುಟುಂಬದವರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ನಮ್ಮ ಹೊಸ ಜೀವನದ ಆರಂಭವನ್ನು ಸಂಭ್ರಮಿಸಲು ನಿಮ್ಮನ್ನು ಪ್ರೀತಿಯಿಂದ ಆಹ್ವಾನಿಸುತ್ತೇವೆ.">With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.</p>
           <p class="hero__date" data-en="Sunday · 28 February 2027" data-kn="ಭಾನುವಾರ · 28 ಫೆಬ್ರವರಿ 2027">Sunday · 28 February 2027</p>
           <div class="hero__actions">
@@ -280,5 +301,7 @@
     <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close image">×</button>
     <img id="lightboxImage" alt="">
   </dialog>
+  </div>
+  <noscript><style>#invitationCover { display: none !important; } #invitationContent { display: block !important; }</style></noscript>
 </body>
 </html>
