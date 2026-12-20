@@ -215,24 +215,26 @@ html[lang="kn"] .copyright { letter-spacing: 0; text-transform: none; }
     min-height: 490px;
     padding: 50px 0 58px;
     background-image:
-      linear-gradient(180deg, rgba(248, 243, 233, .76), rgba(248, 243, 233, .64) 45%, rgba(248, 243, 233, .8)),
+      linear-gradient(180deg, rgba(48, 25, 34, .5), rgba(48, 25, 34, .56) 45%, rgba(48, 25, 34, .64)),
       url("assets/hero-background.jpeg");
     background-position: center, center 48%;
     background-size: cover;
   }
   .hero::before, .hero__kolam { display: none; }
   .hero__inner { grid-template-columns: 1fr; gap: 0; }
-  .hero__copy { max-width: 520px; margin-inline: auto; text-align: center; text-shadow: 0 1px 8px rgba(248, 243, 233, .9); }
+  .hero__copy { max-width: 520px; margin-inline: auto; color: var(--cream); text-align: center; text-shadow: 0 2px 7px rgba(48, 25, 34, .9); }
+  .hero__copy .eyebrow { color: var(--gold-soft); }
   .hero__copy .ornament { margin-inline: auto; }
   .hero__portrait { display: none; }
-  .hero h1 { display: block; color: var(--kumkum); font: 500 clamp(43px, 13vw, 59px)/.98 var(--serif); text-transform: uppercase; }
+  .hero h1 { display: block; color: var(--cream); font: 500 clamp(43px, 13vw, 59px)/.98 var(--serif); text-transform: uppercase; }
   .hero h1 span { display: block; }
   .hero h1 i { font-size: .72em; }
-  .hero__subtitle { color: var(--kumkum); font-size: clamp(17px, 5vw, 22px); }
-  .hero__invitation { max-width: 440px; margin: 20px auto 17px; font-size: 17px; line-height: 1.55; }
-  .hero__date { margin-bottom: 20px; color: var(--kumkum); font-size: 10px; line-height: 1.8; }
+  .hero__subtitle { color: var(--cream); font-size: clamp(17px, 5vw, 22px); }
+  .hero__invitation { max-width: 440px; margin: 20px auto 17px; color: var(--cream); font-size: 17px; line-height: 1.55; }
+  .hero__date { margin-bottom: 20px; color: var(--cream); font-size: 10px; line-height: 1.8; }
   .hero__actions { flex-direction: column; align-items: center; gap: 9px; }
   .hero__actions .button { width: min(100%, 240px); }
+  .hero__actions .button--outline { border-color: var(--cream); background: rgba(48, 25, 34, .25); color: var(--cream); }
   .scroll-cue { display: none; }
   .section { padding: 62px 0; }
   .section-title { font-size: clamp(32px, 9vw, 42px); }
