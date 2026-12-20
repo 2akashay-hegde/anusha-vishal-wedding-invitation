@@ -205,11 +205,10 @@ html[lang="kn"] .copyright { letter-spacing: 0; text-transform: none; }
   .site-header { position: relative; padding: 12px 0; background: var(--cream); }
   .nav { flex-wrap: wrap; gap: 8px 10px; }
   .brand { white-space: nowrap; }
-  .nav__links { order: 3; display: flex; flex: 0 0 100%; justify-content: space-between; gap: 8px; padding-top: 9px; border-top: 1px solid #C9A24B33; }
-  .nav__links a { font-size: 8px; letter-spacing: .08em; }
-  .nav__actions { gap: 7px; margin-left: auto; }
+  .nav__links { display: none; }
+  .nav__actions { display: none; }
   .nav__menu { display: none; }
-  .audio-hint { display: block; margin: 7px 18px 0; color: var(--muted); text-align: center; font: 10px/1.5 var(--sans); }
+  .audio-hint { display: none; }
   .mobile-links:not([hidden]) { display: grid; gap: 0; padding: 4px 18px 12px; border-top: 1px solid #C9A24B33; background: var(--cream); }
   .mobile-links a { padding: 10px 0; color: var(--ink); font: 700 11px var(--sans); letter-spacing: .1em; text-decoration: none; text-transform: uppercase; }
   .hero {
