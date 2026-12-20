@@ -24,36 +24,34 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Lato:wght@400;700&family=Noto+Serif+Kannada:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js?v=20261220-cover" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261220-gallery-section-removed">
+  <script src="script.js?v=20261220-gallery-section-removed" defer></script>
 </head>
 <body>
   <section class="invitation-cover" id="invitationCover" aria-labelledby="coverTitle">
     <div class="invitation-cover__frame">
       <div class="invitation-cover__copy">
         <p class="eyebrow eyebrow--center" data-en="A beautiful beginning" data-kn="ಸುಂದರ ಆರಂಭ">A beautiful beginning</p>
+        <p class="invitation-cover__message">Our families approved, and we’re making it official. Come celebrate with us!</p>
         <span class="ornament" aria-hidden="true">❧</span>
-        <p class="invitation-cover__subtitle" data-en="Together, with love &amp; blessings" data-kn="ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ">Together, with love &amp; blessings</p>
         <h1 id="coverTitle"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
         <div class="invitation-cover__actions">
           <button class="button button--primary" id="openInvitation" type="button">
-            <span data-en="Open Invitation" data-kn="ಆಮಂತ್ರಣ ತೆರೆಯಿರಿ">Open Invitation</span>
+            <span data-en="You are invited" data-kn="ನಿಮ್ಮನ್ನು ಆತ್ಮೀಯವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತೇವೆ">You are invited</span>
             <span aria-hidden="true">↗</span>
           </button>
-          <a class="invitation-cover__skip" id="skipInvitation" href="#home" data-en="Skip to invitation" data-kn="ಆಮಂತ್ರಣಕ್ಕೆ ಹೋಗಿ">Skip to invitation</a>
         </div>
       </div>
     </div>
   </section>
 
   <div id="invitationContent" hidden>
-  <header class="site-header">
+  <header class="site-header" id="home">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Anusha and Vishal, home"><span>Anusha</span><i>&amp;</i><span>Vishal</span></a>
       <div class="nav__links">
         <a href="#story" data-en="Our Story" data-kn="ನಮ್ಮ ಕಥೆ">Our Story</a>
         <a href="#events" data-en="Celebrations" data-kn="ಮದುವೆ ಸಮಾರಂಭಗಳು">Celebrations</a>
-        <a href="#gallery" data-en="Gallery" data-kn="ಚಿತ್ರಗಳು">Gallery</a>
         <a href="#invitation" data-en="Invitation" data-kn="ಆಮಂತ್ರಣ">Invitation</a>
       </div>
       <div class="nav__actions">
@@ -68,51 +66,12 @@
     <div class="mobile-links" id="mobileLinks" hidden>
       <a href="#story" data-en="Our Story" data-kn="ನಮ್ಮ ಕಥೆ">Our Story</a>
       <a href="#events" data-en="Celebrations" data-kn="ಮದುವೆ ಸಮಾರಂಭಗಳು">Celebrations</a>
-      <a href="#gallery" data-en="Gallery" data-kn="ಚಿತ್ರಗಳು">Gallery</a>
       <a href="#invitation" data-en="Invitation" data-kn="ಆಮಂತ್ರಣ">Invitation</a>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="home" aria-labelledby="heroTitle">
-      <div class="hero__kolam" aria-hidden="true"></div>
-      <div class="hero__inner shell">
-        <div class="hero__copy">
-          <p class="eyebrow" data-en="A beautiful beginning" data-kn="ಸುಂದರ ಆರಂಭ">A beautiful beginning</p>
-          <span class="ornament" aria-hidden="true">❧</span>
-          <p class="hero__subtitle" data-en="Together, with love &amp; blessings" data-kn="ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ">Together, with love &amp; blessings</p>
-          <h1 id="heroTitle" tabindex="-1"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
-          <p class="hero__invitation" data-en="With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever." data-kn="ನಮ್ಮ ಕುಟುಂಬದವರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ನಮ್ಮ ಹೊಸ ಜೀವನದ ಆರಂಭವನ್ನು ಸಂಭ್ರಮಿಸಲು ನಿಮ್ಮನ್ನು ಪ್ರೀತಿಯಿಂದ ಆಹ್ವಾನಿಸುತ್ತೇವೆ.">With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever.</p>
-          <p class="hero__date" data-en="Sunday · 28 February 2027" data-kn="ಭಾನುವಾರ · 28 ಫೆಬ್ರವರಿ 2027">Sunday · 28 February 2027</p>
-          <div class="hero__actions">
-            <a class="button button--primary" href="#events" data-en="Explore the invitation" data-kn="ಆಮಂತ್ರಣವನ್ನು ನೋಡಿ">Explore the invitation</a>
-            <a class="button button--outline" href="#invitation" data-en="Kannada invitation" data-kn="ಕನ್ನಡ ಆಮಂತ್ರಣ">Kannada invitation</a>
-          </div>
-        </div>
-        <figure class="hero__portrait">
-          <span class="hero__portrait-border" aria-hidden="true"></span>
-          <img src="assets/couple-main.webp" alt="Anusha and Vishal together" width="1365" height="2048" fetchpriority="high">
-          <figcaption data-en="A new chapter begins" data-kn="ಹೊಸ ಅಧ್ಯಾಯದ ಆರಂಭ">A new chapter begins</figcaption>
-        </figure>
-      </div>
-      <a class="scroll-cue" href="#story" aria-label="Scroll to our story"><span></span></a>
-    </section>
-
-    <section class="story section" id="story">
-      <div class="shell story__grid reveal">
-        <div class="story__image">
-          <img src="assets/couple-portrait.webp" alt="Anusha and Vishal outdoors" loading="lazy" width="900" height="650">
-          <span class="story__seal" aria-hidden="true">A <i>&amp;</i> V</span>
-        </div>
-        <div class="story__copy">
-          <p class="eyebrow" data-en="Two hearts, one journey" data-kn="ಎರಡು ಹೃದಯಗಳು, ಒಂದೇ ಪಯಣ">Two hearts, one journey</p>
-          <h2 class="section-title" data-en="A little about us" data-kn="ನಮ್ಮ ಕಥೆ">A little about us</h2>
-          <span class="ornament" aria-hidden="true">❧</span>
-          <p data-en="With grateful hearts and the love of our families, we are beginning a beautiful new chapter together. It would mean the world to have you with us as we celebrate, make memories, and share the joy of our wedding." data-kn="ಕುಟುಂಬದ ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ ನಾವು ಹೊಸ ಜೀವನವನ್ನು ಆರಂಭಿಸುತ್ತಿದ್ದೇವೆ. ನಮ್ಮ ಸಂತೋಷದ ಕ್ಷಣಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಲು ಮತ್ತು ನಿಮ್ಮ ಆಶೀರ್ವಾದ ಪಡೆಯಲು ಕಾತರರಾಗಿದ್ದೇವೆ.">With grateful hearts and the love of our families, we are beginning a beautiful new chapter together. It would mean the world to have you with us as we celebrate, make memories, and share the joy of our wedding.</p>
-          <p class="story__signoff" data-en="We look forward to celebrating with you." data-kn="ನಿಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸಲು ಎದುರು ನೋಡುತ್ತಿದ್ದೇವೆ.">We look forward to celebrating with you.</p>
-        </div>
-      </div>
-    </section>
+  <main tabindex="-1">
+    <section class="story" id="story" aria-hidden="true"></section>
 
     <section class="events section" id="events">
       <div class="shell">
@@ -205,28 +164,6 @@
       </div>
     </section>
 
-    <section class="gallery section" id="gallery">
-      <div class="shell">
-        <p class="eyebrow eyebrow--center" data-en="A few favourite moments" data-kn="ನಮ್ಮ ನೆಚ್ಚಿನ ಕ್ಷಣಗಳು">A few favourite moments</p>
-        <h2 class="section-title section-title--center" data-en="Our Little Love Story" data-kn="ನಮ್ಮ ಸುಂದರ ಪ್ರೇಮಕಥೆ">Our Little Love Story</h2>
-        <p class="section-intro" data-en="Tap a photograph to see it in full." data-kn="ಚಿತ್ರವನ್ನು ದೊಡ್ಡದಾಗಿ ನೋಡಲು ಅದರ ಮೇಲೆ ಒತ್ತಿ.">Tap a photograph to see it in full.</p>
-        <div class="gallery__grid">
-          <button class="gallery__item gallery__item--feature" type="button" data-lightbox="assets/couple-main.webp" data-alt-en="Anusha and Vishal together" data-alt-kn="ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್ ಜೊತೆಯಾಗಿ">
-            <img src="assets/couple-main.webp" alt="Anusha and Vishal together" width="900" height="1350" loading="lazy">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox="assets/couple-bw.webp" data-alt-en="Anusha and Vishal — black and white portrait" data-alt-kn="ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್ — ಕಪ್ಪು ಬಿಳುಪು ಚಿತ್ರ">
-            <img src="assets/couple-bw.webp" alt="Anusha and Vishal — black and white portrait" width="900" height="650" loading="lazy">
-          </button>
-          <button class="gallery__item" type="button" data-lightbox="assets/couple-portrait.webp" data-alt-en="Anusha and Vishal outdoors" data-alt-kn="ಹೊರಾಂಗಣದಲ್ಲಿ ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್" >
-            <img src="assets/couple-portrait.webp" alt="Anusha and Vishal outdoors" width="900" height="650" loading="lazy">
-          </button>
-          <button class="gallery__item gallery__item--detail" type="button" data-lightbox="assets/rings-mehendi.webp" data-alt-en="Wedding rings and mehendi detail" data-alt-kn="ಮದುವೆಯ ಉಂಗುರಗಳು ಮತ್ತು ಮೆಹಂದಿ">
-            <img src="assets/rings-mehendi.webp" alt="Wedding rings and mehendi detail" width="900" height="650" loading="lazy">
-          </button>
-        </div>
-      </div>
-    </section>
-
     <section class="invitation section" id="invitation">
       <div class="shell invitation__inner">
         <p class="eyebrow eyebrow--center" data-en="A cherished family tradition" data-kn="ಕುಟುಂಬದ ಅಮೂಲ್ಯ ಸಂಪ್ರದಾಯ">A cherished family tradition</p>
@@ -270,15 +207,7 @@
       </div>
     </section>
 
-    <section class="rsvp section" id="rsvp">
-      <div class="shell rsvp__inner reveal">
-        <span class="rsvp__flower" aria-hidden="true">✿</span>
-        <p class="eyebrow" data-en="Your presence is our present" data-kn="ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ ನಮಗೆ ಉಡುಗೊರೆ">Your presence is our present</p>
-        <h2 class="section-title" data-en="Will you celebrate with us?" data-kn="ನಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸುತ್ತೀರಾ?">Will you celebrate with us?</h2>
-        <p data-en="Please let us know if you can join us. We would be delighted to celebrate together." data-kn="ನೀವು ನಮ್ಮೊಂದಿಗೆ ಸೇರಬಹುದೇ ಎಂದು ತಿಳಿಸಿ. ಒಟ್ಟಿಗೆ ಸಂಭ್ರಮಿಸಲು ನಮಗೆ ಸಂತೋಷವಾಗುತ್ತದೆ.">Please let us know if you can join us. We would be delighted to celebrate together.</p>
-        <a class="button button--green" id="whatsappRsvp" href="https://wa.me/" target="_blank" rel="noopener noreferrer" data-en="RSVP on WhatsApp" data-kn="ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಪ್ರತಿಕ್ರಿಯಿಸಿ">RSVP on WhatsApp</a>
-      </div>
-    </section>
+    <section class="rsvp" id="rsvp" aria-hidden="true"></section>
 
     <footer class="thank-you">
       <div class="shell thank-you__inner">

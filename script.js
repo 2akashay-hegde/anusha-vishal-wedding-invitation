@@ -9,7 +9,6 @@ const translations = {
     openMenu: "Open navigation",
     closeMenu: "Close navigation",
     countdownComplete: "With love and blessings, the celebrations have begun.",
-    rsvp: "Namaskara! I would love to RSVP for Anusha and Vishal's wedding celebrations on 28 February and 7 March 2027.",
     shareTitle: "Anusha & Vishal — Wedding Invitation",
     shareText: "Join Anusha and Vishal for their wedding celebrations in Karnataka."
   },
@@ -19,7 +18,6 @@ const translations = {
     openMenu: "ನ್ಯಾವಿಗೇಶನ್ ತೆರೆಯಿರಿ",
     closeMenu: "ನ್ಯಾವಿಗೇಶನ್ ಮುಚ್ಚಿರಿ",
     countdownComplete: "ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ, ನಮ್ಮ ಸಂಭ್ರಮ ಆರಂಭವಾಗಿದೆ.",
-    rsvp: "ನಮಸ್ಕಾರ! 2027ರ ಫೆಬ್ರವರಿ 28 ಮತ್ತು ಮಾರ್ಚ್ 7ರಂದು ನಡೆಯುವ ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್ ಅವರ ಮದುವೆ ಸಮಾರಂಭಕ್ಕೆ ನನ್ನ ಹಾಜರಾತಿ ತಿಳಿಸುತ್ತಿದ್ದೇನೆ.",
     shareTitle: "ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್ — ಮದುವೆ ಆಮಂತ್ರಣ",
     shareText: "ಕರ್ನಾಟಕದಲ್ಲಿ ನಡೆಯುವ ಅನುಷಾ ಮತ್ತು ವಿಶಾಲ್ ಅವರ ಮದುವೆ ಸಮಾರಂಭಕ್ಕೆ ಬನ್ನಿ."
   }
@@ -38,17 +36,14 @@ const invitationContent = document.getElementById("invitationContent");
 let currentLanguage = "en";
 let statusTimeout;
 
-function revealInvitationContent(event) {
-  event.preventDefault();
+function revealInvitationContent() {
   invitationCover.hidden = true;
   invitationContent.hidden = false;
-  const heroTitle = document.getElementById("heroTitle");
-  heroTitle.focus();
+  document.querySelector("main").focus();
   window.scrollTo(0, 0);
 }
 
 document.getElementById("openInvitation").addEventListener("click", revealInvitationContent);
-document.getElementById("skipInvitation").addEventListener("click", revealInvitationContent);
 
 function showStatus(message) {
   liveStatus.textContent = message;
@@ -64,11 +59,6 @@ function updateMusicLabel() {
   musicToggle.setAttribute("aria-pressed", String(isPlaying));
 }
 
-function updateRsvpLink() {
-  const message = translations[currentLanguage].rsvp;
-  document.getElementById("whatsappRsvp").href = `https://wa.me/?text=${encodeURIComponent(message)}`;
-}
-
 function setLanguage(language) {
   currentLanguage = language;
   document.documentElement.lang = language;
@@ -81,12 +71,6 @@ function setLanguage(language) {
   languageToggle.setAttribute("aria-label", language === "en" ? "Switch to Kannada" : "Switch to English");
   menuToggle.setAttribute("aria-label", translations[language][mobileLinks.hidden ? "openMenu" : "closeMenu"]);
   updateMusicLabel();
-  updateRsvpLink();
-
-  document.querySelectorAll("[data-alt-en][data-alt-kn]").forEach((button) => {
-    const alt = button.dataset[language === "en" ? "altEn" : "altKn"];
-    button.querySelector("img").alt = alt;
-  });
 }
 
 languageToggle.addEventListener("click", () => {
@@ -238,13 +222,6 @@ function openLightbox(src, alt) {
   lightbox.showModal();
 }
 
-document.querySelectorAll("[data-lightbox]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const alt = button.querySelector("img").alt;
-    openLightbox(button.dataset.lightbox, alt);
-  });
-});
-
 document.getElementById("lightboxClose").addEventListener("click", () => lightbox.close());
 lightbox.addEventListener("click", (event) => {
   if (event.target === lightbox) lightbox.close();
@@ -308,5 +285,3 @@ document.querySelectorAll(".reveal").forEach((element) => {
     element.classList.add("is-visible");
   }
 });
-
-updateRsvpLink();
