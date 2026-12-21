@@ -445,3 +445,27 @@ img { max-width: 100%; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+body.details-page {
+  --cream: #572031;
+  --paper: #572031;
+  --kumkum: #D4AF6A;
+  --leaf: #D4AF6A;
+  --gold: #D4AF6A;
+  --gold-soft: #D4AF6A;
+  --ink: #D4AF6A;
+  --muted: #D4AF6A;
+  background: #572031;
+  color: #D4AF6A;
+}
+.details-page .events,
+.details-page .schedule,
+.details-page .thank-you { background: #572031; }
+.details-page .event-card { border-color: var(--gold); outline-color: var(--gold); box-shadow: none; }
+.details-page .button--outline:hover,
+.details-page .button--outline:focus-visible { background: var(--gold); color: #572031; }
+.details-page .thank-you { color: var(--gold); }
+.details-page .thank-you h2,
+.details-page .thank-you__inner > p:not(.eyebrow):not(.thank-you__names),
+.details-page .thank-you__names i { color: var(--gold); }
+.details-page .copyright { background: #572031; color: var(--gold); }
