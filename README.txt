@@ -2,9 +2,9 @@ ANUSHA & VISHAL — WEDDING INVITATION
 
 Project files:
 - index.html — invitation cover.
-- details.html — celebration details, schedule, countdown, and venue information.
+- details.html — celebration details, schedule, and venue information.
 - style.css — responsive styling and visual theme.
-- script.js — language toggle, optional music controls, and the wedding countdown.
+- script.js — optional music controls.
 - assets/ — original wedding photographs and the music track.
 - assets/og-image.jpg — social sharing preview derived from the existing couple photo.
 

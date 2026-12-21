@@ -6,7 +6,6 @@ const musicToggle = document.getElementById("musicToggle");
 const musicLabel = document.getElementById("musicLabel");
 const backgroundMusic = document.getElementById("backgroundMusic");
 const liveStatus = document.getElementById("liveStatus");
-const countdown = document.getElementById("weddingCountdown");
 let statusTimeout;
 
 function showStatus(message) {
@@ -44,28 +43,4 @@ if (musicToggle && backgroundMusic && musicLabel) {
         : "Music could not be played. Check that the MP3 file is available.");
     }
   });
-}
-
-if (countdown) {
-  const weddingDate = new Date("2027-02-28T10:05:00+05:30").getTime();
-  const units = {
-    days: document.getElementById("countdownDays"),
-    hours: document.getElementById("countdownHours"),
-    minutes: document.getElementById("countdownMinutes"),
-    seconds: document.getElementById("countdownSeconds")
-  };
-  let countdownTimer;
-
-  function updateCountdown() {
-    const remaining = Math.max(0, weddingDate - Date.now());
-    units.days.textContent = String(Math.floor(remaining / 86400000));
-    units.hours.textContent = String(Math.floor((remaining / 3600000) % 24)).padStart(2, "0");
-    units.minutes.textContent = String(Math.floor((remaining / 60000) % 60)).padStart(2, "0");
-    units.seconds.textContent = String(Math.floor((remaining / 1000) % 60)).padStart(2, "0");
-
-    if (remaining === 0 && countdownTimer) window.clearInterval(countdownTimer);
-  }
-
-  updateCountdown();
-  countdownTimer = window.setInterval(updateCountdown, 1000);
 }
