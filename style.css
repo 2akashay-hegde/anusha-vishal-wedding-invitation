@@ -304,7 +304,6 @@ img { max-width: 100%; }
 .nav__links a { color: var(--ink); font: 700 10px var(--sans); letter-spacing: .11em; text-decoration: none; text-transform: uppercase; }
 .nav__links a:hover, .nav__links a:focus-visible { color: var(--kumkum); }
 .nav__actions { display: none; }
-.details-header .nav__actions { display: flex; }
 .language-toggle, .music-toggle { min-height: 38px; border: 1px solid var(--gold); background: #fffaf0cc; color: var(--kumkum); cursor: pointer; }
 .language-toggle { padding: 8px 11px; font: 700 11px var(--sans); }
 .music-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 30px; font: 700 10px var(--sans); letter-spacing: .06em; }
@@ -338,15 +337,12 @@ img { max-width: 100%; }
 .event-card .event-card__date { color: var(--leaf); font: 700 11px var(--sans); letter-spacing: .04em; }
 .event-card__actions { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 16px; }
 .event-card__actions .button { min-height: 40px; }
-.details-page .events.section { padding-block: clamp(52px, 8vw, 88px); }
-.details-page .events .section-title { text-align: center; }
-.details-page .timeline { margin-top: 36px; }
-.details-page .event-card { border-radius: 2px; background: var(--paper); box-shadow: 0 12px 30px #3A2E2A09; }
-.details-page .event-card h2 { margin: 0 0 10px; color: var(--kumkum); font: 500 clamp(25px, 3vw, 32px)/1.1 var(--serif); }
-.details-page .event-card .event-card__time { color: var(--kumkum); font: italic 16px/1.55 var(--serif); }
-.details-page .event-card .event-card__venue { color: var(--muted); font: 16px/1.55 var(--serif); }
-.details-page .event-card__actions .text-link { align-self: center; }
-.details-schedule { background: var(--paper); }
+.details-celebrations.section { padding-block: clamp(52px, 8vw, 88px); }
+.details-celebrations .timeline { margin-top: 36px; }
+.details-celebrations .event-card { border-radius: 2px; background: var(--paper); box-shadow: 0 12px 30px #3A2E2A09; }
+.details-celebrations .event-card .event-card__time { color: var(--kumkum); font: italic 16px/1.55 var(--serif); }
+.details-celebrations .event-card .event-card__venue { color: var(--muted); font: 16px/1.55 var(--serif); }
+.details-celebrations .event-card__actions .text-link { align-self: center; }
 .traditional-invitation { background: linear-gradient(180deg, #F8F3E9, #F1E9D9); }
 .traditional-invitation__inner { max-width: 860px; }
 .traditional-invitation__card {
@@ -366,7 +362,6 @@ img { max-width: 100%; }
 .traditional-invitation__card .traditional-invitation__names { margin-bottom: 0; color: var(--kumkum); font: 500 30px var(--serif); }
 .traditional-invitation__names i { color: var(--gold); }
 .traditional-invitation__card .traditional-invitation__translation { margin-bottom: 0; color: var(--muted); font: italic 17px/1.6 var(--serif); }
-.details-page .thank-you__inner { padding-top: 70px; }
 
 .schedule {
   --schedule-paper: #FFFCF5;
