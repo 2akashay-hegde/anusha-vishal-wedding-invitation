@@ -18,22 +18,9 @@ const musicToggle = document.getElementById("musicToggle");
 const musicLabel = document.getElementById("musicLabel");
 const backgroundMusic = document.getElementById("backgroundMusic");
 const liveStatus = document.getElementById("liveStatus");
-const invitationLink = document.querySelector('.invitation-cover__actions a[href="#celebrations"]');
-const celebrationDetails = document.getElementById("celebrations");
 const countdown = document.getElementById("weddingCountdown");
 let currentLanguage = "en";
 let statusTimeout;
-
-if (invitationLink && celebrationDetails) {
-  invitationLink.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.history.pushState(null, "", "#celebrations");
-    celebrationDetails.scrollIntoView({
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-      block: "start"
-    });
-  });
-}
 
 function showStatus(message) {
   if (!liveStatus) return;

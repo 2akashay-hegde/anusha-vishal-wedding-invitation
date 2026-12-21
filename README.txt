@@ -1,7 +1,8 @@
 ANUSHA & VISHAL — WEDDING INVITATION
 
 Project files:
-- index.html — invitation cover, same-page celebration details, schedule, and accessible controls.
+- index.html — invitation cover.
+- details.html — celebration details, schedule, countdown, and venue information.
 - style.css — responsive styling and visual theme.
 - script.js — language toggle, optional music controls, and the wedding countdown.
 - assets/ — original wedding photographs and the music track.
@@ -13,11 +14,11 @@ Preview locally:
 3. Visit: http://localhost:8000
 
 Kannada invitation:
-- index.html includes a Kannada text invitation.
+- details.html includes a Kannada text invitation.
 - The original family invitation card image is not in the checked assets folder.
 
 Publish with GitHub Pages:
-1. Push index.html, style.css, script.js, README.txt, and the assets folder to main.
+1. Push index.html, details.html, style.css, script.js, README.txt, and the assets folder to main.
 2. In repository Settings > Pages, choose Deploy from a branch.
 3. Select main and /(root), then Save.
 4. Wait for the deployment to finish and open the Pages URL.
