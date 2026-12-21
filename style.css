@@ -364,14 +364,6 @@ img { max-width: 100%; }
   .schedule__events p { font-size: 15px; }
 }
 
-.places { background: var(--cream); }
-.places__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
-.place-card { padding: 26px 18px; border-top: 1px solid var(--gold); background: var(--paper); text-align: center; }
-.place-card > span { color: var(--gold); font-size: 26px; }
-.place-card h3 { margin: 11px 0 4px; color: var(--kumkum); font: 500 25px var(--serif); }
-.place-card p { margin: 0 0 13px; color: var(--muted); font: 15px var(--serif); }
-.place-card a { color: var(--leaf); font: 700 10px var(--sans); letter-spacing: .1em; text-decoration-color: var(--gold); text-underline-offset: 4px; text-transform: uppercase; }
-
 .thank-you { background: var(--kumkum); color: var(--cream); text-align: center; }
 .thank-you__inner { max-width: 640px; padding: 70px 0 55px; }
 .thank-you .eyebrow { color: var(--gold-soft); }
@@ -437,8 +429,6 @@ img { max-width: 100%; }
   .event-card__time strong, .event-card__venue strong { display: none; }
   .event-card__actions { flex-direction: column; align-items: center; gap: 11px; margin-top: 18px; }
   .event-card__actions .button { min-width: 126px; }
-  .places__grid { grid-template-columns: 1fr; max-width: 500px; margin-inline: auto; }
-  .place-card { padding: 20px; }
   .thank-you__inner { padding: 60px 0 48px; }
   .thank-you h2 { font: 500 clamp(38px, 10vw, 46px)/1.1 var(--serif); }
 }
