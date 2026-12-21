@@ -18,8 +18,19 @@ const musicToggle = document.getElementById("musicToggle");
 const musicLabel = document.getElementById("musicLabel");
 const backgroundMusic = document.getElementById("backgroundMusic");
 const liveStatus = document.getElementById("liveStatus");
+const invitationLink = document.querySelector('.invitation-cover__actions a[href="#schedule"]');
+const scheduleSection = document.getElementById("schedule");
 let currentLanguage = "en";
 let statusTimeout;
+
+invitationLink.addEventListener("click", (event) => {
+  event.preventDefault();
+  window.history.pushState(null, "", "#schedule");
+  scheduleSection.scrollIntoView({
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    block: "start"
+  });
+});
 
 function showStatus(message) {
   liveStatus.textContent = message;

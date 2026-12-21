@@ -90,7 +90,7 @@ img { max-width: 100%; }
   z-index: 1;
   display: grid;
   grid-template-rows: minmax(0, 1fr);
-  width: min(920px, 100%);
+  width: min(1038px, 100%);
   height: calc(100svh - 48px);
   min-height: calc(100svh - 48px);
   place-items: stretch;
@@ -190,6 +190,45 @@ img { max-width: 100%; }
   margin: 0 auto 14px;
   color: #E2BF78;
   text-shadow: 0 0 10px rgba(226, 191, 120, .4);
+}
+.invitation-cover__copy .ornament--rings {
+  position: relative;
+  width: 76px;
+  height: 22px;
+  margin-bottom: 12px;
+  overflow: visible;
+  color: #E2BF78;
+}
+.invitation-cover__copy .ornament--rings::before,
+.invitation-cover__copy .ornament--rings::after {
+  position: absolute;
+  top: 10px;
+  width: 27px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+.invitation-cover__copy .ornament--rings::before { left: 0; }
+.invitation-cover__copy .ornament--rings::after { right: 0; }
+.invitation-cover__copy .ornament--rings i,
+.invitation-cover__copy .ornament--rings b {
+  position: absolute;
+  top: 3px;
+  width: 15px;
+  height: 15px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: rgba(42, 15, 28, .15);
+  font-style: normal;
+}
+.invitation-cover__copy .ornament--rings i { left: 23px; }
+.invitation-cover__copy .ornament--rings b {
+  right: 23px;
+  width: 16px;
+  height: 16px;
+  background: #E2BF78;
+  border: 2px solid #5A1F35;
+  box-shadow: 0 0 0 1px #E2BF78;
 }
 .invitation-cover__copy h1 {
   grid-row: 4;
@@ -304,7 +343,9 @@ img { max-width: 100%; }
   --schedule-maroon: #57192C;
   --schedule-gold: #B08D45;
   padding: clamp(14px, 3vh, 30px) 0;
-  background: var(--schedule-paper);
+  background:
+    linear-gradient(rgba(255, 252, 245, .68), rgba(255, 252, 245, .68)),
+    url("assets/IMG_1443.JPEG") center 48% / cover no-repeat;
   color: var(--schedule-maroon);
   font-family: var(--serif);
 }
@@ -469,12 +510,16 @@ html[lang="kn"] .copyright { letter-spacing: 0; text-transform: none; }
   .shell { width: min(100% - 36px, 560px); }
   .invitation-cover { padding: 14px; }
   .invitation-cover__frame { height: calc(100svh - 28px); min-height: calc(100svh - 28px); padding: 24px 18px; }
-  .invitation-cover__copy .eyebrow { top: 12px; gap: 8px; font-size: 12px; letter-spacing: .2em; }
+  .invitation-cover__copy { background-size: 100% 58%; }
+  .invitation-cover__copy .eyebrow { top: 8px; right: 8px; left: 8px; gap: 8px; font-size: 11px; letter-spacing: .18em; }
   .invitation-cover__copy .eyebrow::before,
   .invitation-cover__copy .eyebrow::after { width: 16px; flex-basis: 16px; }
-  .invitation-cover__message { top: 42px; font-size: 20px; }
-  .invitation-cover__copy h1 { font-size: 46px; }
-  .invitation-cover__actions { top: 0; }
+  .invitation-cover__message { top: 44px; right: 8px; left: 8px; max-width: 94%; font-size: clamp(18px, 5.2vw, 21px); line-height: 1.42; }
+  .invitation-cover__copy .ornament--rings { margin-bottom: 9px; transform: scale(.86); }
+  .invitation-cover__copy h1 { font-size: clamp(44px, 13vw, 56px); line-height: 1; }
+  .invitation-cover__copy h1 i { margin: 5px 0; font-size: 28px; }
+  .invitation-cover__actions { top: 0; margin-top: 14px; }
+  .invitation-cover__actions .button { min-width: min(220px, 82vw); padding: 14px 18px; }
   .site-header { position: relative; padding: 12px 0; background: var(--cream); }
   .nav { flex-wrap: wrap; gap: 8px 10px; }
   .brand { white-space: nowrap; }
