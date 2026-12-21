@@ -36,6 +36,7 @@ img { max-width: 100%; }
 .button--green:hover, .button--green:focus-visible { background: #30472c; }
 .button--outline { border-color: var(--gold); background: transparent; color: var(--kumkum); }
 .button--outline:hover, .button--outline:focus-visible { background: var(--kumkum); color: white; }
+.back-button { width: 46px; flex: 0 0 46px; padding: 0; font: 700 20px/1 var(--sans); letter-spacing: 0; }
 .button--light { border-color: var(--gold-soft); background: transparent; color: var(--cream); }
 .button--light:hover, .button--light:focus-visible { background: var(--cream); color: var(--kumkum); }
 
