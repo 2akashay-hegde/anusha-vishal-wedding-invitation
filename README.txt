@@ -13,9 +13,8 @@ Preview locally:
 2. Run: python -m http.server 8000
 3. Visit: http://localhost:8000
 
-Kannada invitation:
-- details.html includes a Kannada text invitation.
-- The original family invitation card image is not in the checked assets folder.
+Invitation text:
+- details.html includes the invitation message in English.
 
 Publish with GitHub Pages:
 1. Push index.html, details.html, style.css, script.js, README.txt, and the assets folder to main.
