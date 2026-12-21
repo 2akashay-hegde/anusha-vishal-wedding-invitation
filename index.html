@@ -24,8 +24,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Lato:wght@400;700&family=Noto+Serif+Kannada:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261220-gallery-section-removed">
-  <script src="script.js?v=20261220-gallery-section-removed" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261221-centered-schedule-cards">
+  <script src="script.js?v=20261221-schedule-only" defer></script>
 </head>
 <body>
   <section class="invitation-cover" id="invitationCover" aria-labelledby="coverTitle">
@@ -36,199 +36,95 @@
         <span class="ornament" aria-hidden="true">❧</span>
         <h1 id="coverTitle"><span>Anusha</span><i>&amp;</i><span>Vishal</span></h1>
         <div class="invitation-cover__actions">
-          <button class="button button--primary" id="openInvitation" type="button">
+          <a class="button button--primary" href="#schedule">
             <span data-en="You are invited" data-kn="ನಿಮ್ಮನ್ನು ಆತ್ಮೀಯವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತೇವೆ">You are invited</span>
             <span aria-hidden="true">↗</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <div id="invitationContent" hidden>
+  <div id="invitationContent">
   <header class="site-header" id="home">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Anusha and Vishal, home"><span>Anusha</span><i>&amp;</i><span>Vishal</span></a>
-      <div class="nav__links">
-        <a href="#story" data-en="Our Story" data-kn="ನಮ್ಮ ಕಥೆ">Our Story</a>
-        <a href="#events" data-en="Celebrations" data-kn="ಮದುವೆ ಸಮಾರಂಭಗಳು">Celebrations</a>
-        <a href="#invitation" data-en="Invitation" data-kn="ಆಮಂತ್ರಣ">Invitation</a>
-      </div>
       <div class="nav__actions">
         <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch to Kannada">ಕನ್ನಡ</button>
         <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
           <span aria-hidden="true">♫</span> <span id="musicLabel" data-en="Play music" data-kn="ಸಂಗೀತ ಪ್ಲೇ ಮಾಡಿ">Play music</span>
         </button>
       </div>
-      <button class="nav__menu" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileLinks" aria-label="Open navigation">☰</button>
     </nav>
-    <p class="audio-hint" data-en="Your browser may block automatic playback. Tap the music button to start." data-kn="ನಿಮ್ಮ ಬ್ರೌಸರ್ ಸ್ವಯಂಚಾಲಿತ ಸಂಗೀತವನ್ನು ನಿರ್ಬಂಧಿಸಬಹುದು. ಪ್ರಾರಂಭಿಸಲು ಸಂಗೀತ ಬಟನ್ ಒತ್ತಿ.">Your browser may block automatic playback. Tap the music button to start.</p>
-    <div class="mobile-links" id="mobileLinks" hidden>
-      <a href="#story" data-en="Our Story" data-kn="ನಮ್ಮ ಕಥೆ">Our Story</a>
-      <a href="#events" data-en="Celebrations" data-kn="ಮದುವೆ ಸಮಾರಂಭಗಳು">Celebrations</a>
-      <a href="#invitation" data-en="Invitation" data-kn="ಆಮಂತ್ರಣ">Invitation</a>
-    </div>
   </header>
 
   <main tabindex="-1">
-    <section class="story" id="story" aria-hidden="true"></section>
-
-    <section class="events section" id="events">
-      <div class="shell">
-        <p class="eyebrow eyebrow--center" data-en="Save the dates" data-kn="ದಿನಾಂಕಗಳನ್ನು ನೆನಪಿಡಿ">Save the dates</p>
-        <h2 class="section-title section-title--center" data-en="Wedding Celebrations" data-kn="ಮದುವೆ ಸಮಾರಂಭಗಳು">Wedding Celebrations</h2>
-        <p class="section-intro" data-en="Your presence and blessings will make each celebration even more special." data-kn="ನಿಮ್ಮ ಉಪಸ್ಥಿತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳು ನಮ್ಮ ಸಂಭ್ರಮವನ್ನು ಇನ್ನಷ್ಟು ವಿಶೇಷಗೊಳಿಸುತ್ತವೆ.">Your presence and blessings will make each celebration even more special.</p>
-        <ol class="timeline">
-          <li class="timeline__item reveal">
-            <span class="timeline__marker" aria-hidden="true">01</span>
-            <article class="event-card">
-              <p class="event-card__eyebrow" data-en="The auspicious moment" data-kn="ಶುಭ ಘಳಿಗೆ">The auspicious moment</p>
-              <h3 data-en="Wedding Ceremony" data-kn="ವಿವಾಹ ಸಮಾರಂಭ">Wedding Ceremony</h3>
-              <p class="event-card__date" data-en="Sunday, 28 February 2027" data-kn="ಭಾನುವಾರ, 28 ಫೆಬ್ರವರಿ 2027">Sunday, 28 February 2027</p>
-              <p class="event-card__time"><strong data-en="Muhurtham:" data-kn="ಮುಹೂರ್ತ:">Muhurtham:</strong> <span data-en="10:05 AM" data-kn="ಬೆಳಿಗ್ಗೆ 10:05">10:05 AM</span></p>
-              <p class="event-card__venue"><strong data-en="Venue:" data-kn="ಸ್ಥಳ:">Venue:</strong> <span data-en="Goli Temple, Sirsi" data-kn="ಗೋಳಿ ದೇವಸ್ಥಾನ, ಸಿರಸಿ">Goli Temple, Sirsi</span></p>
-              <div class="event-card__actions">
-                <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Goli+Temple+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" data-en="Find the venue" data-kn="ಸ್ಥಳವನ್ನು ನೋಡಿ">Find the venue</a>
-                <button class="calendar-button" type="button" data-calendar="wedding" data-en="Add to Calendar +" data-kn="ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ +">Add to Calendar +</button>
-              </div>
-            </article>
-          </li>
-          <li class="timeline__item reveal">
-            <span class="timeline__marker" aria-hidden="true">02</span>
-            <article class="event-card">
-              <p class="event-card__eyebrow" data-en="A family blessing" data-kn="ಕುಟುಂಬದ ಆಶೀರ್ವಾದ">A family blessing</p>
-              <h3 data-en="Groom's House Ceremony" data-kn="ವರನ ಮನೆಯ ಸಮಾರಂಭ">Groom's House Ceremony</h3>
-              <p class="event-card__date" data-en="Sunday, 28 February 2027" data-kn="ಭಾನುವಾರ, 28 ಫೆಬ್ರವರಿ 2027">Sunday, 28 February 2027</p>
-              <p class="event-card__time"><strong data-en="Time:" data-kn="ಸಮಯ:">Time:</strong> <span data-en="Godhuli Muhurta" data-kn="ಗೋಧೂಳಿ ಮುಹೂರ್ತ">Godhuli Muhurta</span></p>
-              <p class="event-card__venue"><strong data-en="Venue:" data-kn="ಸ್ಥಳ:">Venue:</strong> <span data-en="Kangod, Sirsi" data-kn="ಕಂಗೋಡ್, ಸಿರಸಿ">Kangod, Sirsi</span></p>
-              <div class="event-card__actions">
-                <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" data-en="Find the venue" data-kn="ಸ್ಥಳವನ್ನು ನೋಡಿ">Find the venue</a>
-                <button class="calendar-button" type="button" data-calendar="groom" data-en="Add to Calendar +" data-kn="ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ +">Add to Calendar +</button>
-              </div>
-            </article>
-          </li>
-          <li class="timeline__item reveal">
-            <span class="timeline__marker" aria-hidden="true">03</span>
-            <article class="event-card">
-              <p class="event-card__eyebrow" data-en="Let the festivities continue" data-kn="ಸಂಭ್ರಮ ಮುಂದುವರಿಯಲಿ">Let the festivities continue</p>
-              <h3 data-en="Reception" data-kn="ಆತಿಥ್ಯ ಸಮಾರಂಭ">Reception</h3>
-              <p class="event-card__date" data-en="Sunday, 7 March 2027" data-kn="ಭಾನುವಾರ, 7 ಮಾರ್ಚ್ 2027">Sunday, 7 March 2027</p>
-              <p class="event-card__time"><strong data-en="Time:" data-kn="ಸಮಯ:">Time:</strong> <span data-en="11:30 AM onwards" data-kn="ಬೆಳಿಗ್ಗೆ 11:30ರಿಂದ">11:30 AM onwards</span></p>
-              <p class="event-card__venue"><strong data-en="Venue:" data-kn="ಸ್ಥಳ:">Venue:</strong> <span data-en="Havyaka Mahasabha, Bangalore" data-kn="ಹವ್ಯಕ ಮಹಾಸಭಾ, ಬೆಂಗಳೂರು">Havyaka Mahasabha, Bangalore</span></p>
-              <div class="event-card__actions">
-                <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Havyaka+Mahasabha+Bangalore" target="_blank" rel="noopener noreferrer" data-en="Find the venue" data-kn="ಸ್ಥಳವನ್ನು ನೋಡಿ">Find the venue</a>
-                <button class="calendar-button" type="button" data-calendar="reception" data-en="Add to Calendar +" data-kn="ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ +">Add to Calendar +</button>
-              </div>
-            </article>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="schedule section" aria-labelledby="scheduleTitle">
+    <section class="schedule section" id="schedule" aria-labelledby="scheduleTitle">
       <div class="shell schedule__inner">
-        <p class="eyebrow eyebrow--center" data-en="The day we say yes" data-kn="ನಾವು ಒಂದಾಗುವ ದಿನ">The day we say yes</p>
+        <svg class="schedule__toran" viewBox="0 0 1000 120" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="scheduleMangoLeaf">
+              <path d="M0 0C11 1 17 10 0 27C-17 10-11 1 0 0Z" fill="#65734A" stroke="#435231" stroke-width="1.5"></path>
+              <path d="M0 2V24" fill="none" stroke="#435231" stroke-width="1"></path>
+            </g>
+          </defs>
+          <path class="schedule__toran-string" d="M12 12Q500 112 988 12"></path>
+          <g class="schedule__toran-leaves">
+            <use href="#scheduleMangoLeaf" transform="translate(48 18) rotate(-28)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(136 39) rotate(-18)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(224 57) rotate(-12)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(312 72) rotate(-7)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(400 82) rotate(-3)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(500 86)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(600 82) rotate(3)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(688 72) rotate(7)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(776 57) rotate(12)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(864 39) rotate(18)"></use>
+            <use href="#scheduleMangoLeaf" transform="translate(952 18) rotate(28)"></use>
+          </g>
+        </svg>
         <h2 class="section-title section-title--center" id="scheduleTitle" data-en="Wedding Schedule" data-kn="ಮದುವೆಯ ವೇಳಾಪಟ್ಟಿ">Wedding Schedule</h2>
-        <p class="section-intro" data-en="We can't wait to celebrate these moments with you." data-kn="ಈ ಕ್ಷಣಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸಲು ಕಾತರರಾಗಿದ್ದೇವೆ.">We can't wait to celebrate these moments with you.</p>
-        <ol class="schedule__list">
-          <li class="schedule__item">
-            <h3 data-en="Wedding Ceremony" data-kn="ವಿವಾಹ ಸಮಾರಂಭ">Wedding Ceremony</h3>
-            <p data-en="Sunday, 28 February 2027 · Muhurtham at 10:05 AM" data-kn="ಭಾನುವಾರ, 28 ಫೆಬ್ರವರಿ 2027 · ಬೆಳಿಗ್ಗೆ 10:05ಕ್ಕೆ ಮುಹೂರ್ತ">Sunday, 28 February 2027 · Muhurtham at 10:05 AM</p>
-            <p data-en="Goli Temple" data-kn="ಗೋಳಿ ದೇವಸ್ಥಾನ">Goli Temple</p>
+        <ol class="schedule__events">
+          <li>
+            <article class="schedule__card schedule__card--featured">
+              <div class="schedule__card-content">
+                <h3 data-en="Wedding Ceremony" data-kn="ವಿವಾಹ ಸಮಾರಂಭ">Wedding Ceremony</h3>
+                <p class="schedule__day">28</p>
+                <p data-en="Sunday, February 2027" data-kn="ಭಾನುವಾರ, ಫೆಬ್ರವರಿ 2027">Sunday, February 2027</p>
+                <p data-en="Muhurtham at 10:05 AM" data-kn="ಮುಹೂರ್ತ: ಬೆಳಿಗ್ಗೆ 10:05">Muhurtham at 10:05 AM</p>
+                <p data-en="Goli Temple" data-kn="ಗೋಳಿ ದೇವಸ್ಥಾನ">Goli Temple</p>
+                <a class="schedule__directions" href="https://maps.app.goo.gl/Sog21XVwnNaAyRU16" target="_blank" rel="noopener noreferrer"><span class="schedule__directions-label" data-en="Get directions" data-kn="ದಾರಿ ನೋಡಿ">Get directions</span><span class="schedule__map-label" data-en="Map" data-kn="ನಕ್ಷೆ">Map</span></a>
+              </div>
+            </article>
           </li>
-          <li class="schedule__item">
-            <h3 data-en="Groom's House Ceremony" data-kn="ವರನ ಮನೆಯ ಸಮಾರಂಭ">Groom's House Ceremony</h3>
-            <p data-en="Sunday, 28 February 2027 · Godhuli Muhurta" data-kn="ಭಾನುವಾರ, 28 ಫೆಬ್ರವರಿ 2027 · ಗೋಧೂಳಿ ಮುಹೂರ್ತ">Sunday, 28 February 2027 · Godhuli Muhurta</p>
-            <p data-en="Groom's House, Kangod" data-kn="ವರನ ಮನೆ, ಕಂಗೋಡ್">Groom's House, Kangod</p>
+          <li>
+            <article class="schedule__card">
+              <div class="schedule__card-content">
+                <h3 data-en="Groom's House Ceremony" data-kn="ವರನ ಮನೆಯ ಸಮಾರಂಭ">Groom's House Ceremony</h3>
+                <p data-en="Groom's House, Kangod" data-kn="ವರನ ಮನೆ, ಕಂಗೋಡ್">Groom's House, Kangod</p>
+                <a class="schedule__directions" href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer"><span class="schedule__directions-label" data-en="Get directions" data-kn="ದಾರಿ ನೋಡಿ">Get directions</span><span class="schedule__map-label" data-en="Map" data-kn="ನಕ್ಷೆ">Map</span></a>
+              </div>
+            </article>
           </li>
-          <li class="schedule__item">
-            <h3 data-en="Reception" data-kn="ಆತಿಥ್ಯ ಸಮಾರಂಭ">Reception</h3>
-            <p data-en="Sunday, 7 March 2027 · 11:30 AM onwards" data-kn="ಭಾನುವಾರ, 7 ಮಾರ್ಚ್ 2027 · ಬೆಳಿಗ್ಗೆ 11:30ರಿಂದ">Sunday, 7 March 2027 · 11:30 AM onwards</p>
-            <p data-en="Havyaka Mahasabha, Bangalore" data-kn="ಹವ್ಯಕ ಮಹಾಸಭಾ, ಬೆಂಗಳೂರು">Havyaka Mahasabha, Bangalore</p>
+          <li>
+            <article class="schedule__card">
+              <div class="schedule__card-content">
+                <h3 data-en="Grand Reception" data-kn="ಭವ್ಯ ಆರತಕ್ಷತೆ">Grand Reception</h3>
+                <p data-en="Sunday, 7 March 2027" data-kn="ಭಾನುವಾರ, 7 ಮಾರ್ಚ್ 2027">Sunday, 7 March 2027</p>
+                <p data-en="11:30 AM onwards" data-kn="ಬೆಳಿಗ್ಗೆ 11:30ರಿಂದ">11:30 AM onwards</p>
+                <p data-en="Havyaka Mahasabha, Bangalore" data-kn="ಹವ್ಯಕ ಮಹಾಸಭಾ, ಬೆಂಗಳೂರು">Havyaka Mahasabha, Bangalore</p>
+                <a class="schedule__directions" href="https://www.google.com/maps/search/?api=1&amp;query=Havyaka+Mahasabha+Bangalore" target="_blank" rel="noopener noreferrer"><span class="schedule__directions-label" data-en="Get directions" data-kn="ದಾರಿ ನೋಡಿ">Get directions</span><span class="schedule__map-label" data-en="Map" data-kn="ನಕ್ಷೆ">Map</span></a>
+              </div>
+            </article>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="countdown section" aria-labelledby="countdownTitle">
-      <div class="shell countdown__inner reveal">
-        <p class="eyebrow" data-en="The days are counting down" data-kn="ಮದುವೆಯ ದಿನ ಹತ್ತಿರವಾಗುತ್ತಿದೆ">The days are counting down</p>
-        <h2 class="section-title" id="countdownTitle" data-en="Until our forever" data-kn="ನಮ್ಮ ಹೊಸ ಜೀವನದವರೆಗೆ">Until our forever</h2>
-        <p class="countdown__note" id="countdownNote" data-en="We can't wait to celebrate with you." data-kn="ನಿಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸಲು ಕಾತರರಾಗಿದ್ದೇವೆ.">We can't wait to celebrate with you.</p>
-        <div class="countdown__units" id="countdown" aria-live="polite">
-          <div class="countdown__unit"><strong id="days">--</strong><span data-en="Days" data-kn="ದಿನಗಳು">Days</span></div>
-          <div class="countdown__unit"><strong id="hours">--</strong><span data-en="Hours" data-kn="ಗಂಟೆಗಳು">Hours</span></div>
-          <div class="countdown__unit"><strong id="minutes">--</strong><span data-en="Minutes" data-kn="ನಿಮಿಷಗಳು">Minutes</span></div>
-          <div class="countdown__unit"><strong id="seconds">--</strong><span data-en="Seconds" data-kn="ಸೆಕೆಂಡುಗಳು">Seconds</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="invitation section" id="invitation">
-      <div class="shell invitation__inner">
-        <p class="eyebrow eyebrow--center" data-en="A cherished family tradition" data-kn="ಕುಟುಂಬದ ಅಮೂಲ್ಯ ಸಂಪ್ರದಾಯ">A cherished family tradition</p>
-        <h2 class="section-title section-title--center" data-en="Traditional Kannada Invitation" data-kn="ಸಾಂಪ್ರದಾಯಿಕ ಕನ್ನಡ ಆಮಂತ್ರಣ">Traditional Kannada Invitation</h2>
-        <p class="section-intro" data-en="Our family's original invitation, shared with love." data-kn="ನಮ್ಮ ಕುಟುಂಬದ ಮೂಲ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆಯನ್ನು ಪ್ರೀತಿಯಿಂದ ಹಂಚಿಕೊಳ್ಳುತ್ತೇವೆ.">Our family's original invitation, shared with love.</p>
-        <div class="invitation__frame">
-          <p class="invitation__missing" id="invitationMissing" data-en="The original card was not found in this project. Add the unedited image at assets/kannada-invitation.jpg to display it here." data-kn="ಮೂಲ ಆಮಂತ್ರಣ ಪತ್ರಿಕೆ ಈ ಯೋಜನೆಯಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ. ಪ್ರದರ್ಶಿಸಲು ಮೂಲ ಚಿತ್ರವನ್ನು assets/kannada-invitation.jpg ಎಂದು ಸೇರಿಸಿ.">The original card was not found in this project. Add the unedited image at assets/kannada-invitation.jpg to display it here.</p>
-          <img class="invitation__image" id="invitationImage" alt="Original Kannada wedding invitation card" hidden>
-          <div class="invitation__actions" id="invitationActions" hidden>
-            <a class="button button--outline" id="invitationDownload" href="#" download data-en="Download original card" data-kn="ಮೂಲ ಆಮಂತ್ರಣ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ">Download original card</a>
-            <button class="button button--outline" id="invitationZoom" type="button" data-en="View full size" data-kn="ಪೂರ್ಣ ಗಾತ್ರದಲ್ಲಿ ನೋಡಿ">View full size</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="places section" id="places">
-      <div class="shell">
-        <p class="eyebrow eyebrow--center" data-en="We look forward to welcoming you" data-kn="ನಿಮ್ಮನ್ನು ಸ್ವಾಗತಿಸಲು ಎದುರು ನೋಡುತ್ತಿದ್ದೇವೆ">We look forward to welcoming you</p>
-        <h2 class="section-title section-title--center" data-en="Find the Celebrations" data-kn="ಸಮಾರಂಭಗಳ ಸ್ಥಳ">Find the Celebrations</h2>
-        <div class="places__grid">
-          <article class="place-card">
-            <span aria-hidden="true">⌖</span>
-            <h3 data-en="Goli Temple" data-kn="ಗೋಳಿ ದೇವಸ್ಥಾನ">Goli Temple</h3>
-            <p data-en="Sirsi, Karnataka" data-kn="ಸಿರಸಿ, ಕರ್ನಾಟಕ">Sirsi, Karnataka</p>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Goli+Temple+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" data-en="Get directions ↗" data-kn="ದಾರಿ ನೋಡಿ ↗">Get directions ↗</a>
-          </article>
-          <article class="place-card">
-            <span aria-hidden="true">⌖</span>
-            <h3 data-en="Groom's House" data-kn="ವರನ ಮನೆ">Groom's House</h3>
-            <p data-en="Kangod, Sirsi, Karnataka" data-kn="ಕಂಗೋಡ್, ಸಿರಸಿ, ಕರ್ನಾಟಕ">Kangod, Sirsi, Karnataka</p>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" data-en="Get directions ↗" data-kn="ದಾರಿ ನೋಡಿ ↗">Get directions ↗</a>
-          </article>
-          <article class="place-card">
-            <span aria-hidden="true">⌖</span>
-            <h3 data-en="Havyaka Mahasabha" data-kn="ಹವ್ಯಕ ಮಹಾಸಭಾ">Havyaka Mahasabha</h3>
-            <p data-en="Bangalore, Karnataka" data-kn="ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ">Bangalore, Karnataka</p>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Havyaka+Mahasabha+Bangalore" target="_blank" rel="noopener noreferrer" data-en="Get directions ↗" data-kn="ದಾರಿ ನೋಡಿ ↗">Get directions ↗</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="rsvp" id="rsvp" aria-hidden="true"></section>
-
-    <footer class="thank-you">
-      <div class="shell thank-you__inner">
-        <p class="eyebrow" data-en="With love and gratitude" data-kn="ಪ್ರೀತಿ ಮತ್ತು ಕೃತಜ್ಞತೆಯೊಂದಿಗೆ">With love and gratitude</p>
-        <h2 data-en="Thank you" data-kn="ಧನ್ಯವಾದಗಳು">Thank you</h2>
-        <span class="ornament" aria-hidden="true">❧</span>
-        <p data-en="We are so grateful for your love and blessings. We look forward to celebrating these special moments with you." data-kn="ನಿಮ್ಮ ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳಿಗೆ ಹೃತ್ಪೂರ್ವಕ ಧನ್ಯವಾದಗಳು. ಈ ವಿಶೇಷ ಕ್ಷಣಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಆಚರಿಸಲು ಎದುರು ನೋಡುತ್ತಿದ್ದೇವೆ.">We are so grateful for your love and blessings. We look forward to celebrating these special moments with you.</p>
-        <p class="thank-you__names">Anusha <i>&amp;</i> Vishal</p>
-        <button class="button button--light" id="shareInvitation" type="button" data-en="Share invitation" data-kn="ಆಮಂತ್ರಣ ಹಂಚಿಕೊಳ್ಳಿ">Share invitation</button>
-      </div>
-      <p class="copyright">WITH THE BLESSINGS OF OUR FAMILIES · 2027</p>
-    </footer>
   </main>
 
   <audio id="backgroundMusic" src="assets/wedding-music.mp3" preload="none" loop></audio>
   <p class="live-status" id="liveStatus" role="status" aria-live="polite"></p>
-  <dialog class="lightbox" id="lightbox" aria-label="Photograph preview">
-    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close image">×</button>
-    <img id="lightboxImage" alt="">
-  </dialog>
   </div>
-  <noscript><style>#invitationCover { display: none !important; } #invitationContent { display: block !important; }</style></noscript>
 </body>
 </html>
