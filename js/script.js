@@ -11,14 +11,27 @@
   });
   document.body.classList.add('locked');
   main.inert = true;
-  document.getElementById('open').addEventListener('click', () => {
-    cover.classList.add('open');
+  let opening = false;
+  const openButton = document.getElementById('open');
+  const music = document.getElementById('backgroundMusic');
+  openButton.addEventListener('click', () => {
+    if (opening) return;
+    opening = true;
+    openButton.disabled = true;
+    if (music) {
+      const playback = music.play();
+      if (playback && typeof playback.catch === 'function') {
+        playback.catch(error => console.error('Unable to start wedding music:', error));
+      }
+    }
+    cover.classList.add('card-fading', 'doors-opening');
+    document.body.classList.add('doors-opening');
     setTimeout(() => {
       cover.remove();
-      document.body.classList.remove('locked');
+      document.body.classList.remove('locked', 'doors-opening');
       main.inert = false;
       main.focus({ preventScroll: true });
-    }, still ? 0 : 2200);
+    }, still ? 150 : 650);
   });
   const items = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
