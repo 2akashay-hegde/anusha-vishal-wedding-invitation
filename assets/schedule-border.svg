@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 120" role="img" aria-labelledby="title">
+  <title id="title">Gold and wine wedding toran with lotus, diyas, and kalash</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f0cf82"/><stop offset="1" stop-color="#b88635"/></linearGradient>
+    <g id="diya" stroke="#c79b50" stroke-width="2" stroke-linejoin="round">
+      <path d="M-22 0Q0 2 22 0L17 11H-17Z" fill="url(#gold)"/><path d="M-10 5H10" fill="none" stroke="#7a3442"/>
+      <path d="M0-3C-8-10-3-17 0-23C3-17 8-10 0-3Z" fill="#ffd85a" stroke="#e6ab32"/>
+    </g>
+    <g id="kalash" stroke="#c79b50" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M-13 2H13Q13 7 18 13Q21 18 15 24H-15Q-21 18-18 13Q-13 7-13 2Z" fill="url(#gold)"/>
+      <path d="M-17 13H17M-15 19H15M-10 2V-2H10V2" fill="none"/>
+      <path d="M0-4V-26M0-22Q-18-18-18-31Q-6-31 0-23Q6-37 18-31Q18-18 0-22Z" fill="#78945b"/>
+      <circle cy="-22" r="4" fill="#e5b649"/>
+    </g>
+    <g id="flower" fill="#db9b91" stroke="#d0a052" stroke-width="1.5">
+      <ellipse cy="-8" rx="4" ry="7"/><ellipse cy="8" rx="4" ry="7"/><ellipse cx="-8" rx="7" ry="4"/><ellipse cx="8" rx="7" ry="4"/><circle r="3.5" fill="#f0c456"/>
+    </g>
+  </defs>
+  <rect width="720" height="120" rx="4" fill="#572031"/>
+  <path d="M0 94H720M0 107H720" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M0 100H720" stroke="#d5a94f" stroke-width="1" opacity=".75"/>
+  <g fill="#d5a94f">
+    <circle cx="7" cy="22" r="3"/><circle cx="7" cy="43" r="3"/><circle cx="7" cy="64" r="3"/><circle cx="7" cy="84" r="3"/>
+    <circle cx="713" cy="22" r="3"/><circle cx="713" cy="43" r="3"/><circle cx="713" cy="64" r="3"/><circle cx="713" cy="84" r="3"/>
+  </g>
+  <use href="#kalash" x="42" y="68"/><use href="#kalash" x="678" y="68"/>
+  <use href="#flower" x="132" y="81"/><use href="#flower" x="588" y="81"/>
+  <use href="#diya" x="216" y="84"/><use href="#diya" x="300" y="84"/><use href="#diya" x="420" y="84"/><use href="#diya" x="504" y="84"/>
+  <g transform="translate(360 70)" stroke="#d5a94f" stroke-width="2" stroke-linejoin="round">
+    <path d="M0-28C-7-17-28-16-27 1C-26 16-12 25 0 30C12 25 26 16 27 1C28-16 7-17 0-28Z" fill="#6c2b3e"/>
+    <path d="M0 18C-20 8-14-5 0-13C14-5 20 8 0 18Z" fill="#e7b94f"/>
+    <path d="M0 14C-10 7-8 0 0-7C8 0 10 7 0 14Z" fill="#f8f3e9" stroke="#d39c3f"/>
+    <path d="M-17 18Q0 25 17 18" fill="none"/>
+    <circle cy="2" r="3" fill="#db9b91" stroke="none"/>
+  </g>
+</svg>

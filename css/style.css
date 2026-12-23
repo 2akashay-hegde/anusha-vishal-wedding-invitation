@@ -100,3 +100,5 @@ h1,h2,h3,.names{color:var(--wine)}#cover .names,footer .names{color:var(--paper)
 #cover.doors-opening .garland{transition-delay:0s!important}
 }
 .events{width:100%}.hero .names i{color:var(--wine)}
+
+.schedule-divider{display:block;width:min(280px,80%);height:auto;margin:30px auto 0}
