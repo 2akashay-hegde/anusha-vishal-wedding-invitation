@@ -27,11 +27,20 @@
     cover.classList.add('card-fading', 'doors-opening');
     document.body.classList.add('doors-opening');
     setTimeout(() => {
-      cover.remove();
+      cover.classList.add('cover-hidden');
       document.body.classList.remove('locked', 'doors-opening');
       main.inert = false;
       main.focus({ preventScroll: true });
     }, still ? 150 : 650);
+  });
+  document.getElementById('back-button')?.addEventListener('click', () => {
+    cover.classList.remove('cover-hidden', 'card-fading', 'doors-opening');
+    document.body.classList.remove('doors-opening');
+    document.body.classList.add('locked');
+    main.inert = true;
+    openButton.disabled = false;
+    opening = false;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
   const items = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {

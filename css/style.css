@@ -1,4 +1,5 @@
-:root{--wine:#572031;--gold:#B99455;--paper:#F8F3E9;--ink:#3A2E2A;--serif:'Cormorant Garamond',Georgia,serif;--script:'Great Vibes',cursive;--sans:Lato,system-ui,sans-serif}
+:root{--wine:#572031;--gold:#B99455;--paper:#F8F3E9;--ink:#3A2E2A;--serif:'Cataneo BT',Georgia,serif;--script:'Cataneo BT',Georgia,serif;--sans:'Cataneo BT',Georgia,serif}
+*{font-family:'Cataneo BT',Georgia,serif!important}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--paper);color:var(--ink);font:400 16px/1.5 var(--sans);text-align:center;overflow-x:hidden}
 body::before,body::after{content:"";position:fixed;top:0;bottom:0;z-index:8;width:32px;pointer-events:none;opacity:.78;background:linear-gradient(var(--gold),var(--gold)) 3px 0/1px 100% no-repeat,linear-gradient(var(--gold),var(--gold)) 29px 0/1px 100% no-repeat,radial-gradient(circle at 16px 18px,var(--gold) 0 3px,transparent 3.5px) 0 0/32px 68px repeat-y,radial-gradient(circle at 16px 9px,var(--gold) 0 4px,transparent 4.5px) 0 0/32px 68px repeat-y,radial-gradient(circle at 24px 18px,var(--gold) 0 4px,transparent 4.5px) 0 0/32px 68px repeat-y,radial-gradient(circle at 16px 27px,var(--gold) 0 4px,transparent 4.5px) 0 0/32px 68px repeat-y,radial-gradient(circle at 8px 18px,var(--gold) 0 4px,transparent 4.5px) 0 0/32px 68px repeat-y,radial-gradient(ellipse 4px 8px at 7px 48px,var(--gold) 90%,transparent 100%) 0 0/32px 68px repeat-y,radial-gradient(ellipse 4px 8px at 25px 55px,var(--gold) 90%,transparent 100%) 0 0/32px 68px repeat-y}
@@ -13,6 +14,10 @@ body::after{right:2px;transform:scaleX(-1)}
 :lang(ta):not(:lang(en)){font-family:'Noto Serif Tamil','Noto Serif',serif}
 :lang(te):not(:lang(en)){font-family:'Noto Serif Telugu','Noto Serif',serif}
 #main{opacity:1;transition:opacity .65s ease-in-out}
+.back-button{position:fixed;top:max(16px,env(safe-area-inset-top));left:48px;z-index:7;display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;background:var(--paper);color:var(--wine);box-shadow:0 3px 12px #3a2e2a22;cursor:pointer;transition:transform .2s,background .2s}
+.back-button:hover{transform:translateX(-2px);background:#efe4d1}
+.back-button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:480px){.back-button{left:42px;width:42px;height:42px}}
 body.locked{overflow:hidden}
 body.locked #main{opacity:0}
 body.doors-opening #main{opacity:1}
@@ -30,6 +35,7 @@ h3{font-size:1.75rem;line-height:1.2}
 .gold{background:var(--gold);border-color:var(--gold);color:var(--wine)}
 #cover{display:none}
 .js #cover{display:flex;position:fixed;inset:0;z-index:9;align-items:center;justify-content:center;overflow:hidden;perspective:1200px;perspective-origin:center;background:transparent;color:#FBF3E4;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom))}
+.js #cover.cover-hidden{display:none}
 .warm-light{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,rgba(255,220,150,.85) 0,rgba(255,198,104,.38) 30%,rgba(255,198,104,0) 68%);opacity:0;transition:opacity .65s ease-in-out}
 .door{position:fixed;top:0;bottom:0;z-index:3;width:50vw;background:#571F31;border:1px solid #C29A5B;backface-visibility:hidden;transform-style:preserve-3d;transition:transform .65s ease-in-out}
 .door::before{content:"";position:absolute;inset:16px;border:1px solid #C29A5B;opacity:.65;pointer-events:none}
@@ -102,3 +108,20 @@ h1,h2,h3,.names{color:var(--wine)}#cover .names,footer .names{color:var(--paper)
 .events{width:100%}.hero .names i{color:var(--wine)}
 
 .schedule-divider{display:block;width:min(280px,80%);height:auto;margin:30px auto 0}
+
+/* Full-screen photo cover */
+.js #cover{display:flex;align-items:stretch;justify-content:center;padding:0;perspective:none;background:#261e22 url('../assets/cover-background.jpeg') center 68%/cover no-repeat}
+.js #cover::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(22,16,20,.43) 0%,rgba(22,16,20,.29) 42%,rgba(22,16,20,.38) 70%,rgba(22,16,20,.52) 100%);pointer-events:none}
+.js #cover .invite{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;width:min(100%,560px);max-width:none;height:100%;margin:0;padding:max(7vh,52px) 16px max(24px,env(safe-area-inset-bottom));border:0;border-radius:0;background:transparent;transition:opacity .4s ease}
+.js #cover .invite .tag{margin:0 0 clamp(14px,2.5vh,24px);color:#D1B778;font:600 clamp(21px,4vw,28px)/1.25 'Cataneo BT',Georgia,serif;letter-spacing:.025em;text-shadow:0 2px 12px #180f15aa}
+.js #cover .invite .msg{max-width:32ch;margin:0;color:#F8F3E9;font:400 clamp(15px,2.8vw,19px)/1.5 'Cataneo BT',Georgia,serif;text-shadow:0 2px 10px #180f15cc}
+.js #cover .invite .names{display:flex;flex-direction:column;align-items:center;gap:0;margin:clamp(18px,3.5vh,32px) 0 0;color:#F8F3E9;font:700 clamp(40px,9vw,62px)/.98 'Cataneo BT',Georgia,serif;text-shadow:0 2px 14px #180f15bb}
+.js #cover .invite .names i{color:#D1B778;font:600 clamp(26px,6vw,36px)/1.1 'Cataneo BT',Georgia,serif;font-style:normal}
+.js #cover .invite .btn{display:flex;width:min(100%,300px);min-width:0;min-height:50px;margin:22px auto 0;padding:10px 20px;border:0;border-radius:999px;background:#B5945B;color:#3D1422;font:700 clamp(16px,3.2vw,19px)/1.2 'Cataneo BT',Georgia,serif;box-shadow:0 8px 24px #1b101644}
+.js #cover .invite .btn::after{display:none}
+@media(max-height:650px){.js #cover .invite{padding-top:34px}.js #cover .invite .tag{margin-bottom:10px}.js #cover .invite .names{margin-top:16px}.js #cover .invite .btn{margin-top:16px}}
+.js #cover{background-color:#261e22;background-image:url('../assets/cover-background.jpeg');background-position:center 68%;background-size:cover}
+.js #cover::before{background:linear-gradient(180deg,rgba(22,16,20,.43) 0%,rgba(22,16,20,.29) 42%,rgba(22,16,20,.38) 70%,rgba(22,16,20,.52) 100%)}
+.js #cover::after{content:"";position:absolute;inset:18px;z-index:2;pointer-events:none;border:1px solid rgba(209,183,120,.76);box-shadow:inset 0 0 0 6px rgba(87,32,49,.17),0 0 0 1px rgba(87,32,49,.3);background-image:radial-gradient(ellipse 4px 7px at 50% 50%,rgba(209,183,120,.8) 0 55%,transparent 65%),radial-gradient(ellipse 4px 7px at 50% 50%,rgba(209,183,120,.8) 0 55%,transparent 65%);background-size:22px 16px,22px 16px;background-position:center 7px,center calc(100% - 7px);background-repeat:repeat-x}
+.js #cover .invite{z-index:3}
+@media(max-width:480px){.js #cover::after{inset:12px}}
